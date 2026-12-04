@@ -1,7 +1,7 @@
 {
   "order": 1,
   "slug": "artemis",
-  "title": "ARTEMIS",
+  "title": "ARTEMISssssss",
   "cover": "/images/cover-artemis.webp",
   "meta": [
     {
@@ -86,5 +86,8 @@
       "src": "/images/artemis-4.png",
       "caption": "Après"
     }
-  ]
+  ],
+  "testimonial": {
+    "heading": "-"
+  }
 }

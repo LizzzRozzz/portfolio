@@ -1,0 +1,116 @@
+# Decap CMS: the /admin space to edit texts and images without code.
+backend:
+  name: github
+  repo: LizzzRozzz/portfolio
+  branch: main
+
+# Lets you try /admin on your computer: run "npx decap-server" beside "npm run dev".
+local_backend: true
+
+locale: fr
+media_folder: public/images
+public_folder: /images
+
+collections:
+  - name: site
+    label: Site
+    files:
+      - name: site
+        label: Accueil, profil et contact
+        file: content/site.json
+        format: json
+        fields:
+          - label: Profil
+            name: profile
+            widget: object
+            fields:
+              - { label: Prénom, name: firstName, widget: string }
+              - { label: Nom, name: lastName, widget: string }
+              - { label: Photo, name: avatar, widget: image }
+              - { label: Email, name: email, widget: string }
+              - { label: LinkedIn, name: linkedin, widget: string }
+              - { label: Métier (cartes), name: discipline, widget: string }
+              - { label: Ancienne accroche, name: headline, widget: text, required: false }
+              - { label: Ancienne intro, name: intro, widget: text, required: false }
+          - label: Accroche
+            name: positioning
+            widget: object
+            fields:
+              - { label: Petite ligne au-dessus du nom, name: kicker, widget: string }
+              - { label: Accroche, name: headline, widget: text }
+              - { label: Introduction, name: intro, widget: text }
+          - label: Ce que j'apporte à l'immersif
+            name: pillars
+            widget: list
+            fields:
+              - { label: Titre, name: title, widget: string }
+              - { label: Texte, name: text, widget: text }
+          - label: Projets en cours de conception
+            name: comingSoon
+            widget: object
+            fields:
+              - { label: Titre, name: title, widget: string }
+              - { label: Texte, name: text, widget: text }
+              - label: Projets
+                name: items
+                widget: list
+                fields:
+                  - { label: Titre, name: title, widget: string }
+                  - { label: Mots-clés, name: tags, widget: list }
+                  - { label: "Teinte du visuel (0-360)", name: hue, widget: number, value_type: int }
+          - { label: Phrase de contact, name: contactTitle, widget: string }
+
+  - name: projects
+    label: Études de cas
+    label_singular: Étude de cas
+    folder: content/projects
+    extension: json
+    format: json
+    create: true
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "{{order}} · {{title}}"
+    sortable_fields: [order, title]
+    fields:
+      - { label: "Ordre d'affichage", name: order, widget: number, value_type: int }
+      - { label: "Identifiant dans l'adresse (ex. mon-projet)", name: slug, widget: string, pattern: ['^[a-z0-9-]+$', 'minuscules, chiffres et tirets'] }
+      - { label: Titre, name: title, widget: string }
+      - { label: Image de couverture, name: cover, widget: image }
+      - label: Informations
+        name: meta
+        widget: list
+        summary: "{{label}} : {{value}}"
+        fields:
+          - { label: "Libellé (SECTEUR, OUTILS, EXPÉRIENCE, ANNÉE, CLIENT)", name: label, widget: string }
+          - { label: Valeur, name: value, widget: string }
+      - { label: Contexte, name: context, widget: list, field: { label: Paragraphe, name: text, widget: text } }
+      - label: Ce qu'il faut retenir
+        name: keyPoints
+        widget: list
+        fields:
+          - { label: Emoji, name: icon, widget: string }
+          - { label: Titre, name: title, widget: string }
+          - { label: Texte, name: text, widget: text }
+      - { label: "Intro du domaine d'intervention", name: scopeIntro, widget: text, required: false }
+      - label: Domaine d'intervention
+        name: scope
+        widget: list
+        required: false
+        fields:
+          - { label: Début en gras, name: lead, widget: string, required: false }
+          - { label: Texte, name: text, widget: text }
+      - label: Livrables
+        name: deliverables
+        widget: list
+        fields:
+          - { label: Image, name: src, widget: image }
+          - { label: Légende, name: caption, widget: string, required: false }
+      - label: Témoignage
+        name: testimonial
+        widget: object
+        required: false
+        fields:
+          - { label: "Titre (ex. témoignage.)", name: heading, widget: string }
+          - { label: Citations, name: quotes, widget: list, field: { label: Citation, name: text, widget: text } }
+          - { label: Auteur, name: author, widget: string, required: false }
+          - { label: Fonction, name: role, widget: string, required: false }

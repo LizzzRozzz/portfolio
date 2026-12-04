@@ -1,0 +1,92 @@
+{
+  "order": 2,
+  "slug": "inside-innovation",
+  "title": "INSIDE INNO",
+  "cover": "/images/cover-inside-innovation.jpg",
+  "meta": [
+    {
+      "label": "SECTEUR",
+      "value": "BANQUE"
+    },
+    {
+      "label": "OUTILS",
+      "value": "Figma, FigmaJam, Teams, Méthodologie Agile"
+    },
+    {
+      "label": "EXPÉRIENCE",
+      "value": "UX/UI DESIGN"
+    },
+    {
+      "label": "ANNÉE",
+      "value": "2022"
+    },
+    {
+      "label": "CLIENT",
+      "value": "CRÉDIT AGRICOLE CIB"
+    }
+  ],
+  "context": [
+    "Dans le cadre de sa stratégie d’innovation, Crédit Agricole CIB souhaitait concevoir une véritable plateforme digitale dédiée à l’innovation, afin de centraliser, valoriser et piloter l’ensemble de ses initiatives internes. Jusqu’alors, les projets et idées étaient suivis via des fichiers Excel, des présentations PowerPoint ou des échanges par e-mail, rendant la gestion du pipeline d’innovation lourde et peu lisible. Le projet Inside Inno avait pour ambition de créer un outil collaboratif unique, accessible à tous les collaborateurs, leur permettant de soumettre, suivre et valoriser leurs idées, tout en offrant aux équipes Innovation une vision consolidée du funnel d’innovation.",
+    "La page d’accueil devait également incarner une vitrine de l’innovation chez CACIB, présentant les projets phares, les partenariats FinTech et les retours d’expérience des collaborateurs."
+  ],
+  "keyPoints": [
+    {
+      "icon": "🔍",
+      "title": "Problème business",
+      "text": "Gestion de l’innovation fragmentée (Excel, PPT, emails) entraînant un manque de lisibilité, de traçabilité et de pilotage du pipeline d’innovation chez CACIB."
+    },
+    {
+      "icon": "🛠️",
+      "title": "Actions menées",
+      "text": "Recherche utilisateurs et cadrage fonctionnel multi-profils, animation d’ateliers de priorisation et de co-création, conception des parcours et de la navigation, design UX/UI du portail et de la landing page innovation, prototypage interactif et tests utilisateurs."
+    },
+    {
+      "icon": "📈",
+      "title": "Résultats",
+      "text": "Plateforme collaborative centralisant le cycle de vie des idées, vision consolidée du funnel d’innovation pour le comité, amélioration de la prise de décision et de l’engagement des collaborateurs, et création d’une vitrine institutionnelle alignée avec le Design System CACIB."
+    }
+  ],
+  "scope": [
+    {
+      "text": "Recherche utilisateur et cadrage fonctionnel : identification des besoins spécifiques des trois profils (Collaborateurs, Staff Innovation, Comité)."
+    },
+    {
+      "text": "Modélisation des parcours utilisateurs et définition des cas d’usage clés : soumission d'idées, suivi du statut, validation, archivage, indicateurs du funnel d’innovation."
+    },
+    {
+      "text": "Ateliers de priorisation, ateliers co-créatif"
+    },
+    {
+      "text": "Structuration du contenu et de la navigation : conception d’une page d’accueil valorisant l’innovation (actualités, projets, événements, partenariats)."
+    },
+    {
+      "text": "Conception UX/UI du portail en cohérence avec le Design System CACIB."
+    },
+    {
+      "text": "Création du prototype interactif et tests utilisateurs auprès des parties prenantes."
+    }
+  ],
+  "deliverables": [
+    {
+      "src": "/images/inside-innovation-1.png"
+    },
+    {
+      "src": "/images/inside-innovation-2.png",
+      "caption": "Landing page"
+    },
+    {
+      "src": "/images/inside-innovation-3.png"
+    },
+    {
+      "src": "/images/inside-innovation-4.png"
+    }
+  ],
+  "testimonial": {
+    "heading": "témoignage.",
+    "quotes": [
+      "Elise a travaillé quelques années pour le studio Design Pure Pixel que j'ai créé au sein de la banque d'investissement du Crédit Agricole, CACIB. Notre collaboration s'est très bien passée et je ne peux que recommander Elise pour son professionnalisme, son exigence en terme d'UX/UI, et sa bonne humeur."
+    ],
+    "author": "Eric Bezançon",
+    "role": "Responsable du Studio Pure Pixel CACIB"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "order": 3,
+  "slug": "cfr",
+  "title": "CFR",
+  "cover": "/images/cover-cfr.jpg",
+  "meta": [
+    {
+      "label": "SECTEUR",
+      "value": "BANQUE"
+    },
+    {
+      "label": "OUTILS",
+      "value": "Figma, FigmaJam, Teams"
+    },
+    {
+      "label": "EXPÉRIENCE",
+      "value": "UX/UI DESIGN"
+    },
+    {
+      "label": "ANNÉE",
+      "value": "2022"
+    },
+    {
+      "label": "CLIENT",
+      "value": "CRÉDIT AGRICOLE CIB"
+    }
+  ],
+  "context": [
+    "Le projet visait à digitaliser un processus auparavant géré manuellement (Excel, e-mails) en concevant une solution centralisée et collaborative permettant de suivre l’ensemble du cycle de vie d’une demande de données, depuis sa création jusqu’à sa mise à disposition.",
+    "Cette initiative s’inscrivait dans une démarche de gouvernance et de traçabilité des données au sein de l’organisation."
+  ],
+  "keyPoints": [
+    {
+      "icon": "🔍",
+      "title": "Problème business",
+      "text": "Un processus manuel et fragmenté (Excel, emails) entraînait lenteurs, erreurs et manque de traçabilité dans la gestion des demandes de données."
+    },
+    {
+      "icon": "🛠️",
+      "title": "Actions menées",
+      "text": "Cadrage stratégique, ateliers de vision & KPIs, interviews utilisateurs, modélisation des parcours, priorisation fonctionnelle, conception UX/UI, prototypage et tests utilisateurs."
+    },
+    {
+      "icon": "📈",
+      "title": "Résultats",
+      "text": "Réduction des temps de traitement, traçabilité complète des demandes, amélioration de la qualité des données et forte adoption utilisateur grâce à une expérience claire et structurante."
+    }
+  ],
+  "scope": [
+    {
+      "text": "Clarifier les besoins avec le client et les stakeholders"
+    },
+    {
+      "text": "Atelier de vision et de KPIs (Fears and hopes, Vision UX : article prospectif, KPI de satisfaction)"
+    },
+    {
+      "text": "Interviews auprès des différents utilisateurs (administrateurs des données, collaborateurs des différentes entités)"
+    },
+    {
+      "text": "Synthèse des interviews sous forme de parcours utilisateurs, userflows et wireframes"
+    },
+    {
+      "text": "Atelier d’idéation et de priorisation des fonctionnalités, backlog de priorisation des fonctionnalités pour les profils Demandeur et Gestionnaire."
+    },
+    {
+      "text": "Mockups HD, Prototypes interactifs"
+    },
+    {
+      "text": "Organisation des test utilisateurs"
+    },
+    {
+      "text": "Présentation finale avec rétrospective (pour chaque écrans principaux du parcours, liste des actions/fonctionnalités, verbatims et questionnements pour de possibles évolutions futures)"
+    }
+  ],
+  "deliverables": [
+    {
+      "src": "/images/cfr-1.png"
+    },
+    {
+      "src": "/images/cfr-2.png"
+    },
+    {
+      "src": "/images/cfr-3.jpg"
+    },
+    {
+      "src": "/images/cfr-4.png",
+      "caption": "Après"
+    }
+  ],
+  "testimonial": {
+    "heading": "verbatims utilisateurs.",
+    "quotes": [
+      "« L’ergonomie est claire »",
+      "« Ca va faire une révolution pour la gestion de la demande. C’est très guidé. Ca va nous faire gagner du temps »"
+    ]
+  }
+}

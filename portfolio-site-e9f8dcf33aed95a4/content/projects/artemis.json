@@ -1,0 +1,90 @@
+{
+  "order": 1,
+  "slug": "artemis",
+  "title": "ARTEMIS",
+  "cover": "/images/cover-artemis.webp",
+  "meta": [
+    {
+      "label": "SECTEUR",
+      "value": "BANQUE"
+    },
+    {
+      "label": "OUTILS",
+      "value": "Figma, Figjam, Jira, Miro, Teams, Méthodologie Agile"
+    },
+    {
+      "label": "EXPÉRIENCE",
+      "value": "UX/UI DESIGN"
+    },
+    {
+      "label": "ANNÉE",
+      "value": "2023"
+    },
+    {
+      "label": "CLIENT",
+      "value": "CRÉDIT AGRICOLE CIB"
+    }
+  ],
+  "context": [
+    "Dans le cadre de la modernisation du système d’information dédié à la gestion des données de référence, Artemis est une refonte complète de l’ancien outil Orion, développé sur un progiciel obsolète, aux performances limitées, à l’ergonomie dépassée et générant de nombreux doublons d’informations. Le projet, sur la refonte de l’outil référentiel de titres et de participations, utilisé par plus de 500 collaborateurs, en intégrant le Design System du groupe afin d’assurer une identité visuelle cohérente et une meilleure maintenabilité. Cette transformation répond également aux nouvelles exigences réglementaires de la Banque Centrale Européenne (BCE) et vise à moderniser l’interface, rationaliser les processus et garantir la qualité, la traçabilité et la gouvernance des données."
+  ],
+  "keyPoints": [
+    {
+      "icon": "🔍",
+      "title": "Problème business",
+      "text": "Outil référentiel obsolète générant doublons, inefficacités opérationnelles et risques de non-conformité réglementaire (BCE) pour plus de 500 collaborateurs."
+    },
+    {
+      "icon": "🛠️",
+      "title": "Actions menées",
+      "text": "Audit de l’existant, cadrage du périmètre MVP avec les métiers et l’IT, animation d’ateliers de co-création, définition des parcours utilisateurs, structuration du backlog (MoSCoW), conception UX/UI et alignement avec le Design System CACIB."
+    },
+    {
+      "icon": "📈",
+      "title": "Résultats",
+      "text": "Vision MVP partagée et validée, navigation et modules repensés (Entités, Personnes, Mandats…), réduction des doublons, fiabilisation et traçabilité des données, gain de temps via import CSV et formulaires intelligents, et socle robuste pour un déploiement à grande échelle."
+    }
+  ],
+  "scope": [
+    {
+      "text": "Audit de l’outil & Sitemap"
+    },
+    {
+      "text": "Cadrage et pilotage fonctionnel : animation des ateliers de priorisation avec les parties prenantes métiers et IT pour définir le périmètre MVP."
+    },
+    {
+      "text": "Parcours utilisateurs."
+    },
+    {
+      "text": "Formalisation du backlog fonctionnel : priorisation des besoins selon la méthode MoSCoW."
+    },
+    {
+      "text": "Ateliers de co-création avec les métiers et les utilisateurs."
+    },
+    {
+      "text": "Conception d’écrans & prototypes interactifs."
+    },
+    {
+      "text": "Design review avec les développeurs."
+    },
+    {
+      "text": "Optimisation de l’organisation et de la production au sein des équipes du projet."
+    }
+  ],
+  "deliverables": [
+    {
+      "src": "/images/artemis-1.png"
+    },
+    {
+      "src": "/images/artemis-2.png"
+    },
+    {
+      "src": "/images/artemis-3.png",
+      "caption": "Avant"
+    },
+    {
+      "src": "/images/artemis-4.png",
+      "caption": "Après"
+    }
+  ]
+}

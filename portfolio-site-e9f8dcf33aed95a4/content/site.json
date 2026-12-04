@@ -1,0 +1,54 @@
+{
+  "profile": {
+    "firstName": "ELISE",
+    "lastName": "RAUZIER",
+    "avatar": "/images/avatar.png",
+    "email": "elise.rauzier@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/eliserauzier/",
+    "headline": "UX/UI designer, 8 ans de conception d'applications métier pour de grands comptes (banque, énergie, industrie).",
+    "intro": "De la recherche utilisateur à la livraison. Aujourd'hui spécialisée dans les expériences immersives.",
+    "discipline": "UX/UI Design"
+  },
+  "positioning": {
+    "kicker": "UX/UI Designer · Chargée de projet immersif",
+    "headline": "UX/UI designer et chargée de projet en expérience immersive : je conçois et je pilote des expériences VR, AR et interactives.",
+    "intro": "8 ans à rendre simples des outils complexes pour de grands comptes. J'apporte cette rigueur UX aux mondes 3D et spatiaux."
+  },
+  "pillars": [
+    {
+      "title": "Guider sans perdre",
+      "text": "Onboarding, repères et retours visuels pour qu'un utilisateur sache toujours où il est et quoi faire."
+    },
+    {
+      "title": "Tester tôt, en situation",
+      "text": "Prototypes immersifs et tests utilisateurs dès les premières semaines, comme sur mes projets métier."
+    },
+    {
+      "title": "Piloter de bout en bout",
+      "text": "Cadrage, planning, budget et coordination des studios 3D, des devs et des métiers, jusqu’à la mise en service."
+    }
+  ],
+  "comingSoon": {
+    "title": "Mes premiers projets immersifs arrivent.",
+    "text": "Deux projets sont en cours de conception. Les études de cas seront publiées ici dès qu'ils seront prêts.",
+    "items": [
+      {
+        "title": "Projet immersif · VR",
+        "tags": [
+          "Réalité virtuelle",
+          "Parcours utilisateur"
+        ],
+        "hue": 265
+      },
+      {
+        "title": "Projet immersif · AR",
+        "tags": [
+          "Réalité augmentée",
+          "Interfaces spatiales"
+        ],
+        "hue": 200
+      }
+    ]
+  },
+  "contactTitle": "Un projet VR, AR ou une installation interactive ? Parlons-en."
+}

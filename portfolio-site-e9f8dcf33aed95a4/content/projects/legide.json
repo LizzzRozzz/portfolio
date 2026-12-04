@@ -1,0 +1,88 @@
+{
+  "order": 6,
+  "slug": "legide",
+  "title": "LÉGIDE",
+  "cover": "/images/cover-legide.jpg",
+  "meta": [
+    {
+      "label": "SECTEUR",
+      "value": "JUSTICE"
+    },
+    {
+      "label": "OUTILS",
+      "value": "Sketch, Illustrator, Invision"
+    },
+    {
+      "label": "EXPÉRIENCE",
+      "value": "UI DESIGN"
+    },
+    {
+      "label": "ANNÉE",
+      "value": "2020"
+    },
+    {
+      "label": "CLIENT",
+      "value": "CHAMBRE DES HUISSIERS DE JUSTICES"
+    }
+  ],
+  "context": [
+    "La Chambre des Huissiers de Justice de Paris (CHDJP), en partenariat avec IBM, a créé Legide, une plateforme de dépôt et de constat basée sur la Blockchain.",
+    "Elle offre aux créateurs, artistes, développeurs, architectes et designers un moyen sécurisé et infalsifiable de protéger leurs œuvres grâce à un enregistrement horodaté.",
+    "Legide relie le monde créatif au domaine juridique, en simplifiant la collaboration entre créateurs et huissiers de justice."
+  ],
+  "keyPoints": [
+    {
+      "icon": "🔍",
+      "title": "Problème business",
+      "text": "Lancement d’un nouveau service blockchain nécessitant une présentation claire et crédible pour faciliter son adoption par les créateurs et instaurer la confiance dès la mise sur le marché."
+    },
+    {
+      "icon": "🛠️",
+      "title": "Actions menées",
+      "text": "Participation aux ateliers métier de cadrage final et conception UX/UI du site vitrine public, avec prototypage pour aligner les parties prenantes et sécuriser la communication produit avant lancement."
+    },
+    {
+      "icon": "📈",
+      "title": "Résultats",
+      "text": "Mise sur le marché d’une plateforme compréhensible et crédible, clarification des messages clés, accélération des arbitrages de fin de projet et retour client très positif soulignant la qualité du travail et le rôle déterminant dans un jalon critique."
+    }
+  ],
+  "scopeIntro": "J’ai créé le site vitrine et leader les réunions de revues des interfaces avec le client.",
+  "scope": [
+    {
+      "lead": "Atelier métier",
+      "text": "co-construction avec les parties prenantes (CHDJP, IBM, designers, huissiers) afin d’identifier les besoins utilisateurs et les attentes fonctionnelles."
+    },
+    {
+      "lead": "Conception UX/UI",
+      "text": "design de l’application mobile et du site web, élaboration de parcours utilisateurs fluides et intuitifs."
+    },
+    {
+      "lead": "Prototypage",
+      "text": "création de maquettes interactives permettant de tester rapidement les concepts et d’itérer en fonction des retours."
+    }
+  ],
+  "deliverables": [
+    {
+      "src": "/images/legide-1.png",
+      "caption": "Landing page"
+    },
+    {
+      "src": "/images/legide-2.png"
+    },
+    {
+      "src": "/images/legide-3.png"
+    },
+    {
+      "src": "/images/legide-4.png"
+    }
+  ],
+  "testimonial": {
+    "heading": "remerciements.",
+    "quotes": [
+      "Bonjour Elise, ce simple mail pour te remercier vivement de ta contribution sur le projet H dont tu sais tout désormais ;) Tes compétences combinées avec tes qualités humaines et relationnelles - Écoute, rigueur, créativité, ouverture d’esprit, curiosité - ont permis d’accélérer pour passer un jalon important, dans un contexte client délicat."
+    ],
+    "author": "Vincent Fournier",
+    "role": "Senior managing consultant - Blockchain & Innovation IBM France - Associate partner IBM Consulting"
+  }
+}

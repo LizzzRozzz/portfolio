@@ -1,0 +1,64 @@
+{
+  "order": 7,
+  "slug": "beyond-asset",
+  "title": "BEYOND ASSET",
+  "cover": "/images/cover-beyond-asset.jpg",
+  "meta": [
+    {
+      "label": "SECTEUR",
+      "value": "AUTOROUTES"
+    },
+    {
+      "label": "OUTILS",
+      "value": "Sketch, Invision, Material Design, Jira, Teams"
+    },
+    {
+      "label": "EXPÉRIENCE",
+      "value": "UX/UI DESIGN"
+    },
+    {
+      "label": "ANNÉE",
+      "value": "2021"
+    },
+    {
+      "label": "CLIENT",
+      "value": "VINCI AUTOROUTES"
+    }
+  ],
+  "context": [
+    "Dans le cadre du développement de la plateforme Beyond Asset chez Sixense, l’objectif du projet était de concevoir une solution robuste et unifiée permettant de centraliser, sécuriser et optimiser la gestion du patrimoine et des opérations de maintenance des infrastructures, tout en améliorant l’ergonomie et la cohérence des interfaces afin d’aligner l’expérience utilisateur sur les standards de la suite Beyond."
+  ],
+  "keyPoints": [
+    {
+      "icon": "🔍",
+      "title": "Problème business",
+      "text": "Gestion des infrastructures fragmentée et UX hétérogène freinant l’adoption, la satisfaction client et la scalabilité de la plateforme Beyond Asset."
+    },
+    {
+      "icon": "🛠️",
+      "title": "Actions menées",
+      "text": "Recueil des besoins et observation terrain auprès des techniciens, ateliers collaboratifs métiers/clients, priorisation des fonctionnalités, conception UX/UI alignée BEYOND (Material Design), mockups et design refinement avec le PO, collaboration étroite avec les équipes dev, tests utilisateurs et pilotage en méthodologie Agile."
+    },
+    {
+      "icon": "📈",
+      "title": "Résultats / Impact",
+      "text": "Expérience utilisateur unifiée et cohérente avec la suite BEYOND, amélioration de la satisfaction client, mise en production rapide et produit prêt à être étendu et commercialisé auprès de nouveaux clients."
+    }
+  ],
+  "scope": [],
+  "deliverables": [
+    {
+      "src": "/images/beyond-asset-1.png",
+      "caption": "Page de connexion"
+    },
+    {
+      "src": "/images/beyond-asset-2.png"
+    },
+    {
+      "src": "/images/beyond-asset-3.png"
+    },
+    {
+      "src": "/images/beyond-asset-4.png"
+    }
+  ]
+}

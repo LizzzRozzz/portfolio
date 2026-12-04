@@ -1,0 +1,100 @@
+{
+  "order": 4,
+  "slug": "risk-orc",
+  "title": "RISK ORC",
+  "cover": "/images/cover-risk-orc.jpg",
+  "meta": [
+    {
+      "label": "SECTEUR",
+      "value": "BANQUE"
+    },
+    {
+      "label": "OUTILS",
+      "value": "Sketch, Illustrator, Photoshop, Méthode Agile (SAFE), équipe internationale"
+    },
+    {
+      "label": "EXPÉRIENCE",
+      "value": "UX/UI DESIGN"
+    },
+    {
+      "label": "ANNÉE",
+      "value": "2018"
+    },
+    {
+      "label": "CLIENT",
+      "value": "BNP PARIBAS"
+    }
+  ],
+  "context": [
+    "Dans le cadre de la refonte du système d’information du risque opérationnel chez BNP Paribas, l’objectif du projet était de concevoir un outil robuste et intégré capable de centraliser, connecter et automatiser la gestion des risques opérationnels, tout en corrigeant les limites des outils existants utilisés dans les salles d’opération, notamment suite aux recommandations de la BCE et de l’audit du BCG."
+  ],
+  "keyPoints": [
+    {
+      "icon": "🔍",
+      "title": "Problème business",
+      "text": "Des outils de gestion du risque opérationnel fragmentés, peu ergonomiques et insuffisamment interconnectés, exposant la banque à des risques opérationnels et réglementaires accrus (recommandations BCE & audit BCG)."
+    },
+    {
+      "icon": "🛠️",
+      "title": "Actions menées",
+      "text": "Conception UX/UI à l’échelle du programme : animation de workshops métiers, définition des personas et parcours, écriture de user stories avec les BA, création de mockups et prototypes, gouvernance de la charte graphique BNP Paribas et accompagnement des équipes techniques dans une démarche Agile à l’échelle."
+    },
+    {
+      "icon": "📈",
+      "title": "Résultats / Impact",
+      "text": "Déploiement de 8 applications cohérentes et interconnectées, adoption d’une charte graphique unifiée, interfaces jugées intuitives par les utilisateurs, réduction des risques d’erreurs humaines et amélioration mesurable de la fiabilité, de l’efficacité opérationnelle et de la conformité réglementaire."
+    }
+  ],
+  "scope": [
+    {
+      "text": "Enrichissement de la charte graphique conforme aux exigences de BNP Paribas, assurant une uniformité visuelle et une meilleure lisibilité des outils."
+    },
+    {
+      "text": "Contrôle du respect de la charte graphique sur l’ensemble du programme."
+    },
+    {
+      "text": "Préparation et animation de workshops collaboratifs avec les métiers et les utilisateurs pour recueillir les besoins des utilisateurs."
+    },
+    {
+      "text": "Personae et parcours utilisateurs."
+    },
+    {
+      "text": "Écriture de User Stories avec les Business Analysts."
+    },
+    {
+      "text": "Création de mockups, prototypes interactifs."
+    },
+    {
+      "text": "Soutien aux équipes techniques dans l'implémentation des solutions UX/UI, en veillant à l'intégration fluide des interfaces avec les systèmes existants."
+    },
+    {
+      "text": "Design review avec les développeurs."
+    },
+    {
+      "text": "Application de la méthodologie Agile à l'échelle aux seins de toutes les équipes du programme."
+    }
+  ],
+  "deliverables": [
+    {
+      "src": "/images/risk-orc-1.png",
+      "caption": "Tableau de bord"
+    },
+    {
+      "src": "/images/risk-orc-2.png"
+    },
+    {
+      "src": "/images/risk-orc-3.png"
+    },
+    {
+      "src": "/images/risk-orc-4.png"
+    }
+  ],
+  "testimonial": {
+    "heading": "témoignage.",
+    "quotes": [
+      "Pendant un an, elle a participé à la refonte du SI du risque opérationnel chez BNPP en tant que designer UX/UI. Son travail, incluant une bibliothèque de composants et une charte graphique conforme, a été salué lors du déploiement des 8 applications. Elle a également soutenu les équipes techniques et animé des workshops pour recueillir les besoins utilisateurs, avec des interfaces user-friendly plébiscitées."
+    ],
+    "author": "Moussa Aliouche",
+    "role": "Responsable UX/UI - Team Leader chez BNP PARIBAS ITG Production"
+  }
+}

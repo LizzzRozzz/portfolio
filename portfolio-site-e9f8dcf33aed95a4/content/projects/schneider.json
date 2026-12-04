@@ -1,0 +1,83 @@
+{
+  "order": 5,
+  "slug": "schneider",
+  "title": "CDC SOLUTION",
+  "cover": "/images/cover-schneider.png",
+  "meta": [
+    {
+      "label": "SECTEUR",
+      "value": "ENERGIE"
+    },
+    {
+      "label": "OUTILS",
+      "value": "Sketch, Illustrator, Invision"
+    },
+    {
+      "label": "EXPÉRIENCE",
+      "value": "UX/UI DESIGN"
+    },
+    {
+      "label": "ANNÉE",
+      "value": "2017"
+    },
+    {
+      "label": "CLIENT",
+      "value": "SCHNEIDER ELECTRIC"
+    }
+  ],
+  "context": [
+    "Dans un contexte de transformation numérique et d’automatisation croissante, IBM a répondu à un appel d’offres de Schneider Electric sous la forme d’un POC (Proof of Concept).",
+    "L’objectif : repenser l’expérience utilisateur du Data Center Cognitif de demain à travers une interface intelligente et centrée sur l’humain.",
+    "Cette solution permet aux équipes techniques de superviser et gérer efficacement les infrastructures critiques du Building Management System (BMS).",
+    "Elle s’adresse aux techniciens, analystes et directeurs techniques, avec pour but de réduire les erreurs humaines et prévenir les interruptions d’activité."
+  ],
+  "keyPoints": [
+    {
+      "icon": "🔍",
+      "title": "Problème business",
+      "text": "Supervision des Data Centers complexe et risquée : données BMS peu lisibles, forte charge cognitive pour les équipes et risque accru d’erreurs humaines pouvant impacter la continuité d’activité."
+    },
+    {
+      "icon": "🛠️",
+      "title": "Actions menées",
+      "text": "Observation terrain en Data Center, interviews utilisateurs et atelier IBM Design Thinking ; conception UX/UI mobile & web d’un POC centré sur la hiérarchisation des alertes, la lisibilité des indicateurs clés et la collaboration entre profils techniques ; prototypage interactif pour valider rapidement les usages."
+    },
+    {
+      "icon": "📈",
+      "title": "Résultats / Impact",
+      "text": "Prototype validé par IBM et Schneider Electric, amélioration de la compréhension des données critiques, prise de décision plus rapide en situation d’incident et forte adhésion des utilisateurs à une approche plus humaine et opérationnelle du pilotage BMS."
+    }
+  ],
+  "scope": [
+    {
+      "lead": "Observation terrain",
+      "text": "visite d’un Data Center et interviews utilisateurs pour comprendre les pratiques, besoins et contraintes réelles du quotidien."
+    },
+    {
+      "lead": "Méthodologie IBM Design Thinking",
+      "text": "animation d’un atelier de co-construction pour définir les personas, parcours utilisateurs et priorités fonctionnelles."
+    },
+    {
+      "lead": "Design UX/UI",
+      "text": "conception d’une application mobile et d’une interface web intégrant les principes d’ergonomie, de hiérarchisation de l’information et de cohérence visuelle."
+    },
+    {
+      "lead": "Prototypage interactif",
+      "text": "élaboration de maquettes testables pour valider rapidement les parcours et les interactions clés."
+    }
+  ],
+  "deliverables": [
+    {
+      "src": "/images/schneider-1.png"
+    },
+    {
+      "src": "/images/schneider-2.png"
+    },
+    {
+      "src": "/images/schneider-3.png"
+    },
+    {
+      "src": "/images/schneider-4.png"
+    }
+  ]
+}

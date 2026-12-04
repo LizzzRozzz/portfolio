@@ -1,0 +1,6 @@
+/* Portfolio colours: change the accent here, it updates the whole site. */
+:root {
+	--accent: #c39bff; /* text, lines, numbers */
+	--accent-strong: #a46bff; /* fills, glows, gradients */
+	--accent-2: #5eb0ff; /* second gradient colour */
+}

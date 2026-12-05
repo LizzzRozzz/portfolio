@@ -198,33 +198,6 @@ watch(
 
 					<section id="livrables" :class="$style.section">
 						<h2 :class="$style.h2"><span>{{ project.scope.length ? '04' : '03' }}</span> {{ t('Livrables', 'Deliverables') }}</h2>
-						<button
-							type="button"
-							:class="$style.cover"
-							:data-look="look"
-							data-test-id="portfolio-deliverables-cover"
-							@click="lightbox = 0"
-						>
-							<svg :class="$style.deco" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-								<polyline points="0,84 18,84 24,76 58,76 64,68 100,68" />
-								<polyline points="62,0 62,10 70,16 70,30" />
-							</svg>
-							<span :class="$style.coverText">
-								<span :class="$style.slideNum">{{ project.deliverables.length }} {{ t('livrables', 'deliverables') }}</span>
-								<strong :class="$style.coverTitle">{{ project.title }}</strong>
-								<span :class="$style.slideBody">{{ metaOf('SECTEUR') || metaOf('CLIENT') }}</span>
-							</span>
-							<span :class="$style.iso" aria-hidden="true">
-								<span
-									v-for="(image, i) in project.deliverables.slice(0, 3)"
-									:key="i"
-									:class="$style.isoCard"
-									:style="{ '--i': i }"
-								>
-									<img :src="image.src" alt="" />
-								</span>
-							</span>
-						</button>
 						<div :class="$style.slides" :data-look="look">
 							<button
 								v-for="(image, i) in project.deliverables"

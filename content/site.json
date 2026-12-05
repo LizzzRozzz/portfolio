@@ -59,42 +59,42 @@
     "photos": [
       {
         "src": "/images/Regard-1.jpg",
-        "caption": "CAPTURE",
+        "caption": "Des milliers de corps, un seul souffle : la rue devient scène.",
         "place": "Sassari, Sardinia"
       },
       {
         "src": "/images/Regard-2.jpg",
-        "caption": "Les matières qu’on a envie de toucher : le premier contact avec un lieu.",
+        "caption": "L'image appelle la main : on veut toucher ce qu'on voit.",
         "place": "Paris, France"
       },
       {
         "src": "/images/Regard-9.jpg",
-        "caption": "Une foule qui ralentit d’elle-même : le lieu dicte le rythme.",
+        "caption": "Le spectacle se joue à quelques mètres : on entend le tissu, on sent la présence.",
         "place": "Palermo, Sicilia"
       },
       {
         "src": "/images/Regard-4.jpg",
-        "caption": "Un rituel répété par tous, sans qu’aucune consigne ne l’explique.",
+        "caption": "Bougies, encens, tapis épais : un lieu qui se ressent avant de se voir.",
         "place": "Marrakech, Morocco"
       },
       {
         "src": "/images/Regard-5.jpg",
-        "caption": "Le seuil entre dehors et dedans, là où l’émotion change.",
+        "caption": "Le moment où tout le monde regarde dans la même direction.",
         "place": "Tokyo, Japan"
       },
       {
         "src": "/images/Regard-6.jpg",
-        "caption": "Une installation qu’on comprend en la traversant.",
+        "caption": "Une fraction de seconde suspendue : le rythme se lit dans le corps.",
         "place": "Paris, France"
       },
       {
         "src": "/images/Regard-7.jpg",
-        "caption": "Le son et la couleur racontent la même chose.",
+        "caption": "Le seuil cadre le regard : l'émotion commence avant d'entrer.",
         "place": "Paris, France"
       },
       {
         "src": "/images/ Regard-8.jpg",
-        "caption": "Un espace vide qui laisse la place à chacun.",
+        "caption": "La nuit, les voix, les drapeaux : une émotion qui se partage.",
         "place": "Saint-Anne, Guadeloupe"
       }
     ]
@@ -150,30 +150,14 @@
     "regard": {
       "intro": "What I notice in places, moods and people: the raw material of my immersive experiences.",
       "captions": [
-        {
-          "text": "Light that guides the eye before any signage."
-        },
-        {
-          "text": "Materials you want to touch: the first contact with a place."
-        },
-        {
-          "text": "A crowd slowing down on its own: the place sets the pace."
-        },
-        {
-          "text": "A ritual everyone repeats, with no instruction to explain it."
-        },
-        {
-          "text": "The threshold between outside and inside, where the mood shifts."
-        },
-        {
-          "text": "An installation you understand by walking through it."
-        },
-        {
-          "text": "Sound and colour tell the same story."
-        },
-        {
-          "text": "An empty space that leaves room for everyone."
-        }
+        "Map { \"text\": \"Thousands of bodies, one breath: the street becomes a stage.\" }",
+        "Map { \"text\": \"The image calls for touch: we reach for what we see.\" }",
+        "Map { \"text\": \"The performance happens up close: you hear the fabric, you feel the presence.\" }",
+        "Map { \"text\": \"Candles, incense, thick rugs: a place you feel before you see it.\" }",
+        "Map { \"text\": \"The moment everyone looks the same way.\" }",
+        "Map { \"text\": \"A split second held in the air: rhythm written in the body.\" }",
+        "Map { \"text\": \"The threshold frames the view: emotion begins before you step in.\" }",
+        "Map { \"text\": \"Night, voices, flags: an emotion meant to be shared.\" }"
       ]
     },
     "about": {

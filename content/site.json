@@ -51,6 +51,51 @@
     ]
   },
   "contactTitle": "Une installation, un événement, une expérience immersive en préparation ? Je serais ravie d'en discuter.",
+  "about": {
+    "text": "Plus de dix ans entre conception d'expériences, coordination de projets et relation client. Chez IBM, j'ai fait le lien entre équipes métier, design, technique et clients, du cadrage au suivi des livrables, pour Crédit Agricole CIB, BNP Paribas, VINCI ou Schneider Electric. Aujourd'hui, je me spécialise dans la gestion de projets immersifs et le design multisensoriel : j'aime faire travailler ensemble créatifs et production pour que chaque expérience voie le jour."
+  },
+  "regard": {
+    "intro": "Ce que j’observe des lieux, des ambiances et des gens : la matière de mes expériences immersives.",
+    "photos": [
+      {
+        "src": "/images/Regard-1.jpg",
+        "caption": "Une lumière rasante qui guide le regard avant toute signalétique.",
+        "place": "Sassari, Sardinia"
+      },
+      {
+        "src": "/images/Regard-2.jpg",
+        "caption": "Les matières qu’on a envie de toucher : le premier contact avec un lieu.",
+        "place": "Paris, France"
+      },
+      {
+        "src": "/images/Regard-3.jpg",
+        "caption": "Une foule qui ralentit d’elle-même : le lieu dicte le rythme.",
+        "place": "Saint-Anne, Guadeloupe"
+      },
+      {
+        "src": "/images/Regard-4.jpg",
+        "caption": "Un rituel répété par tous, sans qu’aucune consigne ne l’explique.",
+        "place": "Marrakech, Morocco"
+      },
+      {
+        "src": "/images/Regard-5.jpg",
+        "caption": "Le seuil entre dehors et dedans, là où l’émotion change.",
+        "place": "Tokyo, Japan"
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-installation/800/1000",
+        "caption": "Une installation qu’on comprend en la traversant."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-colour/800/1000",
+        "caption": "Le son et la couleur racontent la même chose."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-space/800/1000",
+        "caption": "Un espace vide qui laisse la place à chacun."
+      }
+    ]
+  },
   "en": {
     "profile": {
       "headline": "UX/UI designer with 8 years designing business applications for large companies (banking, energy, industry).",
@@ -131,45 +176,5 @@
     "about": {
       "text": "Over ten years across experience design, project coordination and client relations. At IBM, I connected business, design and tech teams with clients, from scoping to deliverable tracking, for Crédit Agricole CIB, BNP Paribas, VINCI and Schneider Electric. Today I specialise in immersive project management and multisensory design: I love bringing creatives and production together so every experience comes to life."
     }
-  },
-  "regard": {
-    "intro": "Ce que j’observe des lieux, des ambiances et des gens : la matière de mes expériences immersives.",
-    "photos": [
-      {
-        "src": "https://picsum.photos/seed/regard-light/800/1000",
-        "caption": "Une lumière rasante qui guide le regard avant toute signalétique."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-texture/800/1000",
-        "caption": "Les matières qu’on a envie de toucher : le premier contact avec un lieu."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-crowd/800/1000",
-        "caption": "Une foule qui ralentit d’elle-même : le lieu dicte le rythme."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-ritual/800/1000",
-        "caption": "Un rituel répété par tous, sans qu’aucune consigne ne l’explique."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-threshold/800/1000",
-        "caption": "Le seuil entre dehors et dedans, là où l’émotion change."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-installation/800/1000",
-        "caption": "Une installation qu’on comprend en la traversant."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-colour/800/1000",
-        "caption": "Le son et la couleur racontent la même chose."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-space/800/1000",
-        "caption": "Un espace vide qui laisse la place à chacun."
-      }
-    ]
-  },
-  "about": {
-    "text": "Plus de dix ans entre conception d'expériences, coordination de projets et relation client. Chez IBM, j'ai fait le lien entre équipes métier, design, technique et clients, du cadrage au suivi des livrables, pour Crédit Agricole CIB, BNP Paribas, VINCI ou Schneider Electric. Aujourd'hui, je me spécialise dans la gestion de projets immersifs et le design multisensoriel : j'aime faire travailler ensemble créatifs et production pour que chaque expérience voie le jour."
   }
 }

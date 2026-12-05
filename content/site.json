@@ -51,6 +51,43 @@
     ]
   },
   "contactTitle": "Un projet VR, AR ou une installation interactive ? Parlons-en.",
+  "regard": {
+    "intro": "Ce que j’observe des lieux, des ambiances et des gens : la matière de mes expériences immersives.",
+    "photos": [
+      {
+        "src": "https://picsum.photos/seed/regard-light/800/1000",
+        "caption": "Une lumière rasante qui guide le regard avant toute signalétique."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-texture/800/1000",
+        "caption": "Les matières qu’on a envie de toucher : le premier contact avec un lieu."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-crowd/800/1000",
+        "caption": "Une foule qui ralentit d’elle-même : le lieu dicte le rythme."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-ritual/800/1000",
+        "caption": "Un rituel répété par tous, sans qu’aucune consigne ne l’explique."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-threshold/800/1000",
+        "caption": "Le seuil entre dehors et dedans, là où l’émotion change."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-installation/800/1000",
+        "caption": "Une installation qu’on comprend en la traversant."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-colour/800/1000",
+        "caption": "Le son et la couleur racontent la même chose."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-space/800/1000",
+        "caption": "Un espace vide qui laisse la place à chacun."
+      }
+    ]
+  },
   "en": {
     "profile": {
       "headline": "UX/UI designer with 8 years designing business applications for large companies (banking, energy, industry).",
@@ -98,6 +135,35 @@
         }
       ]
     },
-    "contactTitle": "A VR or AR project, or an interactive installation? Let's talk."
+    "contactTitle": "A VR or AR project, or an interactive installation? Let's talk.",
+    "regard": {
+      "intro": "What I notice in places, moods and people: the raw material of my immersive experiences.",
+      "captions": [
+        {
+          "text": "Light that guides the eye before any signage."
+        },
+        {
+          "text": "Materials you want to touch: the first contact with a place."
+        },
+        {
+          "text": "A crowd slowing down on its own: the place sets the pace."
+        },
+        {
+          "text": "A ritual everyone repeats, with no instruction to explain it."
+        },
+        {
+          "text": "The threshold between outside and inside, where the mood shifts."
+        },
+        {
+          "text": "An installation you understand by walking through it."
+        },
+        {
+          "text": "Sound and colour tell the same story."
+        },
+        {
+          "text": "An empty space that leaves room for everyone."
+        }
+      ]
+    }
   }
 }

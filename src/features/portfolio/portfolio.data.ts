@@ -58,6 +58,11 @@ const siteEnglish = {
 	...siteFr,
 	...defined(siteEn as Record<string, unknown>),
 	profile: { ...siteFr.profile, ...defined(siteEn?.profile) },
+	// Regard: the photos stay the French ones; English gives the intro and one caption per photo.
+	regard: siteFr.regard && {
+		intro: siteEn?.regard?.intro || siteFr.regard.intro,
+		photos: siteFr.regard.photos.map((p, i) => ({ ...p, caption: siteEn?.regard?.captions?.[i]?.text || p.caption })),
+	},
 } as typeof siteFr;
 
 // Reactive, so every view follows the language switch.

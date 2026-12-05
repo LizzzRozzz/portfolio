@@ -9,6 +9,7 @@ import { RouterLink } from 'vue-router';
 import { UiButton, UiIconButton } from '@/ui';
 import type { PortfolioProject } from './portfolio.data';
 import PortfolioComingSoon from './PortfolioComingSoon.vue';
+import PortfolioRegard from './PortfolioRegard.vue';
 import { portfolioLang, setPortfolioLang, t } from './portfolio.i18n';
 import { portfolioProfile as profile, portfolioProjects, portfolioSite } from './portfolio.data';
 
@@ -65,6 +66,7 @@ const scrollStrip = (dir: 1 | -1) => strip.value?.scrollBy({ left: dir * 520, be
 				<RouterLink :to="{ name: 'PortfolioHome' }" :class="$style.logo">xπ</RouterLink>
 				<nav :class="$style.nav">
 					<RouterLink :to="{ name: 'PortfolioHome', hash: '#realisations' }">{{ t('Réalisations', 'Work') }}</RouterLink>
+					<RouterLink :to="{ name: 'PortfolioHome', hash: '#regard' }">{{ t('Regard', 'Perspective') }}</RouterLink>
 					<RouterLink :to="{ name: 'PortfolioHome', hash: '#contact' }">Contact</RouterLink>
 					<button type="button" :class="$style.langSwitch" data-test-id="portfolio-lang" :aria-label="t('Read in English', 'Lire en français')" @click="setPortfolioLang(portfolioLang === 'fr' ? 'en' : 'fr')">{{ portfolioLang === 'fr' ? 'EN' : 'FR' }}</button>
 				</nav>
@@ -145,6 +147,8 @@ const scrollStrip = (dir: 1 | -1) => strip.value?.scrollBy({ left: dir * 520, be
 				</RouterLink>
 			</div>
 		</section>
+
+		<PortfolioRegard v-if="portfolioSite.regard" :intro="portfolioSite.regard.intro" :photos="portfolioSite.regard.photos ?? []" />
 
 		<section id="contact" :class="$style.contact">
 			<img :src="profile.avatar" alt="" :class="$style.avatar" />

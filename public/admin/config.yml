@@ -59,6 +59,22 @@ collections:
                   - { label: Mots-clés, name: tags, widget: list }
                   - { label: "Teinte du visuel (0-360)", name: hue, widget: number, value_type: int }
           - { label: Phrase de contact, name: contactTitle, widget: string }
+          - label: "Regard (photos, 12 au maximum)"
+            name: regard
+            widget: object
+            collapsed: true
+            required: false
+            fields:
+              - { label: Phrase d'introduction, name: intro, widget: text }
+              - label: Photos
+                name: photos
+                widget: list
+                max: 12
+                summary: "{{caption}}"
+                fields:
+                  - { label: Photo, name: src, widget: image }
+                  - { label: "Ce que tu as observé (légende)", name: caption, widget: string }
+                  - { label: "Lieu (facultatif)", name: place, widget: string, required: false }
           - label: "Version anglaise (English)"
             name: en
             widget: object
@@ -99,6 +115,17 @@ collections:
                       - { label: Mots-clés, name: tags, widget: list }
                       - { label: "Teinte du visuel (0-360)", name: hue, widget: number, value_type: int }
               - { label: Phrase de contact, name: contactTitle, widget: string }
+              - label: Regard
+                name: regard
+                widget: object
+                required: false
+                fields:
+                  - { label: Phrase d'introduction, name: intro, widget: text, required: false }
+                  - label: "Légendes (même ordre que les photos)"
+                    name: captions
+                    widget: list
+                    required: false
+                    field: { label: Légende, name: text, widget: string }
 
   - name: projects
     label: Études de cas

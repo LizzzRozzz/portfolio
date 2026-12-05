@@ -10,7 +10,7 @@
     "discipline": "UX/UI Design"
   },
   "positioning": {
-    "kicker": "Chargée de projets immersifs & multisensoriels · UX/UI Designer  ",
+    "kicker": "Chargée de projets immersifs & multisensoriels · UX Designer  ",
     "headline": "De l'UX design aux expériences immersives : coordination de projets, approche centrée sur l'humain et regard multisensoriel.",
     "intro": "Faire exister des expériences qui se ressentent.\nChargée de projets immersifs et multisensoriels, je fais le lien entre les équipes créatives, techniques et le public, de l'intention jusqu'à l'expérience vécue."
   },
@@ -106,7 +106,7 @@
       "discipline": "UX/UI Design"
     },
     "positioning": {
-      "kicker": "Immersive & Multisensory Project Manager · UX/UI Designer  ",
+      "kicker": "Immersive & Multisensory Project Manager · UX Designer  ",
       "headline": "From UX design to immersive experiences: project coordination, a human-centred approach and a multisensory eye.",
       "intro": "Creating experiences people feel.\nAs an immersive and multisensory project manager, I bridge creative teams, technical teams and audiences, from first intention to lived experience."
     },
@@ -150,15 +150,31 @@
     "regard": {
       "intro": "What I notice in places, moods and people: the raw material of my immersive experiences.",
       "captions": [
-  { "text": "Thousands of bodies, one breath: the street becomes a stage." },
-  { "text": "The image calls for touch: we reach for what we see." },
-  { "text": "The performance happens up close: you hear the fabric, you feel the presence." },
-  { "text": "Candles, incense, thick rugs: a place you feel before you see it." },
-  { "text": "The moment everyone looks the same way." },
-  { "text": "A split second held in the air: rhythm written in the body." },
-  { "text": "The threshold frames the view: emotion begins before you step in." },
-  { "text": "Night, voices, flags: an emotion meant to be shared." }
-]
+        {
+          "text": "Thousands of bodies, one breath: the street becomes a stage."
+        },
+        {
+          "text": "The image calls for touch: we reach for what we see."
+        },
+        {
+          "text": "The performance happens up close: you hear the fabric, you feel the presence."
+        },
+        {
+          "text": "Candles, incense, thick rugs: a place you feel before you see it."
+        },
+        {
+          "text": "The moment everyone looks the same way."
+        },
+        {
+          "text": "A split second held in the air: rhythm written in the body."
+        },
+        {
+          "text": "The threshold frames the view: emotion begins before you step in."
+        },
+        {
+          "text": "Night, voices, flags: an emotion meant to be shared."
+        }
+      ]
     },
     "about": {
       "text": "Over ten years across experience design, project coordination and client relations. At IBM, I connected business, design and tech teams with clients, from scoping to deliverable tracking, for Crédit Agricole CIB, BNP Paribas, VINCI and Schneider Electric. Today I specialise in immersive project management and multisensory design: I love bringing creatives and production together so every experience comes to life."

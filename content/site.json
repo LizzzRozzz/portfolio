@@ -10,9 +10,9 @@
     "discipline": "UX/UI Design"
   },
   "positioning": {
-    "kicker": "UX/UI Designer · Chargée de projet immersif",
-    "headline": "UX/UI designer et chargée de projet en expérience immersive : je conçois et je pilote des expériences VR, AR et interactives.",
-    "intro": "8 ans à rendre simples des outils complexes pour de grands comptes. J'apporte cette rigueur UX aux mondes 3D et spatiaux."
+    "kicker": "Chargée de projets immersifs & multisensoriels · UX/UI Designer ",
+    "headline": "Aujourd'hui au service d'expériences immersives : coordination de projets, approche centrée sur l'humain et regard multisensoriel.",
+    "intro": "Faire exister des expériences qui se ressentent.\nChargée de projets immersifs et multisensoriels, je fais le lien entre les équipes créatives, techniques et le public, de l'intention jusqu'à l'expérience vécue."
   },
   "pillars": [
     {
@@ -51,43 +51,6 @@
     ]
   },
   "contactTitle": "Un projet VR, AR ou une installation interactive ? Parlons-en.",
-  "regard": {
-    "intro": "Ce que j’observe des lieux, des ambiances et des gens : la matière de mes expériences immersives.",
-    "photos": [
-      {
-        "src": "https://picsum.photos/seed/regard-light/800/1000",
-        "caption": "Une lumière rasante qui guide le regard avant toute signalétique."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-texture/800/1000",
-        "caption": "Les matières qu’on a envie de toucher : le premier contact avec un lieu."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-crowd/800/1000",
-        "caption": "Une foule qui ralentit d’elle-même : le lieu dicte le rythme."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-ritual/800/1000",
-        "caption": "Un rituel répété par tous, sans qu’aucune consigne ne l’explique."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-threshold/800/1000",
-        "caption": "Le seuil entre dehors et dedans, là où l’émotion change."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-installation/800/1000",
-        "caption": "Une installation qu’on comprend en la traversant."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-colour/800/1000",
-        "caption": "Le son et la couleur racontent la même chose."
-      },
-      {
-        "src": "https://picsum.photos/seed/regard-space/800/1000",
-        "caption": "Un espace vide qui laisse la place à chacun."
-      }
-    ]
-  },
   "en": {
     "profile": {
       "headline": "UX/UI designer with 8 years designing business applications for large companies (banking, energy, industry).",
@@ -165,5 +128,42 @@
         }
       ]
     }
+  },
+  "regard": {
+    "intro": "Ce que j’observe des lieux, des ambiances et des gens : la matière de mes expériences immersives.",
+    "photos": [
+      {
+        "src": "https://picsum.photos/seed/regard-light/800/1000",
+        "caption": "Une lumière rasante qui guide le regard avant toute signalétique."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-texture/800/1000",
+        "caption": "Les matières qu’on a envie de toucher : le premier contact avec un lieu."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-crowd/800/1000",
+        "caption": "Une foule qui ralentit d’elle-même : le lieu dicte le rythme."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-ritual/800/1000",
+        "caption": "Un rituel répété par tous, sans qu’aucune consigne ne l’explique."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-threshold/800/1000",
+        "caption": "Le seuil entre dehors et dedans, là où l’émotion change."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-installation/800/1000",
+        "caption": "Une installation qu’on comprend en la traversant."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-colour/800/1000",
+        "caption": "Le son et la couleur racontent la même chose."
+      },
+      {
+        "src": "https://picsum.photos/seed/regard-space/800/1000",
+        "caption": "Un espace vide qui laisse la place à chacun."
+      }
+    ]
   }
 }

@@ -150,15 +150,15 @@
     "regard": {
       "intro": "What I notice in places, moods and people: the raw material of my immersive experiences.",
       "captions": [
-        "Map { \"text\": \"Thousands of bodies, one breath: the street becomes a stage.\" }",
-        "Map { \"text\": \"The image calls for touch: we reach for what we see.\" }",
-        "Map { \"text\": \"The performance happens up close: you hear the fabric, you feel the presence.\" }",
-        "Map { \"text\": \"Candles, incense, thick rugs: a place you feel before you see it.\" }",
-        "Map { \"text\": \"The moment everyone looks the same way.\" }",
-        "Map { \"text\": \"A split second held in the air: rhythm written in the body.\" }",
-        "Map { \"text\": \"The threshold frames the view: emotion begins before you step in.\" }",
-        "Map { \"text\": \"Night, voices, flags: an emotion meant to be shared.\" }"
-      ]
+  { "text": "Thousands of bodies, one breath: the street becomes a stage." },
+  { "text": "The image calls for touch: we reach for what we see." },
+  { "text": "The performance happens up close: you hear the fabric, you feel the presence." },
+  { "text": "Candles, incense, thick rugs: a place you feel before you see it." },
+  { "text": "The moment everyone looks the same way." },
+  { "text": "A split second held in the air: rhythm written in the body." },
+  { "text": "The threshold frames the view: emotion begins before you step in." },
+  { "text": "Night, voices, flags: an emotion meant to be shared." }
+]
     },
     "about": {
       "text": "Over ten years across experience design, project coordination and client relations. At IBM, I connected business, design and tech teams with clients, from scoping to deliverable tracking, for Crédit Agricole CIB, BNP Paribas, VINCI and Schneider Electric. Today I specialise in immersive project management and multisensory design: I love bringing creatives and production together so every experience comes to life."

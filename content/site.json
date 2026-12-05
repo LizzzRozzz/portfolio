@@ -83,16 +83,19 @@
         "place": "Tokyo, Japan"
       },
       {
-        "src": "https://picsum.photos/seed/regard-installation/800/1000",
-        "caption": "Une installation qu’on comprend en la traversant."
+        "src": "/images/Regard-6.jpg",
+        "caption": "Une installation qu’on comprend en la traversant.",
+        "place": "Paris, France"
       },
       {
-        "src": "https://picsum.photos/seed/regard-colour/800/1000",
-        "caption": "Le son et la couleur racontent la même chose."
+        "src": "/images/Regard-7.jpg",
+        "caption": "Le son et la couleur racontent la même chose.",
+        "place": "Paris, France"
       },
       {
-        "src": "https://picsum.photos/seed/regard-space/800/1000",
-        "caption": "Un espace vide qui laisse la place à chacun."
+        "src": "/images/ Regard-8.jpg",
+        "caption": "Un espace vide qui laisse la place à chacun.",
+        "place": "Palermo, Sicilia"
       }
     ]
   },

@@ -59,6 +59,13 @@ collections:
                   - { label: Mots-clés, name: tags, widget: list }
                   - { label: "Teinte du visuel (0-360)", name: hue, widget: number, value_type: int }
           - { label: Phrase de contact, name: contactTitle, widget: string }
+          - label: À propos
+            name: about
+            widget: object
+            collapsed: true
+            required: false
+            fields:
+              - { label: Paragraphe, name: text, widget: text }
           - label: "Regard (photos, 12 au maximum)"
             name: regard
             widget: object
@@ -115,6 +122,12 @@ collections:
                       - { label: Mots-clés, name: tags, widget: list }
                       - { label: "Teinte du visuel (0-360)", name: hue, widget: number, value_type: int }
               - { label: Phrase de contact, name: contactTitle, widget: string }
+              - label: À propos
+                name: about
+                widget: object
+                required: false
+                fields:
+                  - { label: Paragraphe, name: text, widget: text, required: false }
               - label: Regard
                 name: regard
                 widget: object

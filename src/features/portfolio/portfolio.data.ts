@@ -58,6 +58,8 @@ const siteEnglish = {
 	...siteFr,
 	...defined(siteEn as Record<string, unknown>),
 	profile: { ...siteFr.profile, ...defined(siteEn?.profile) },
+	// À propos: each English field filled replaces the French one; the CV stays the same file.
+	about: siteFr.about && { ...siteFr.about, ...defined(siteEn?.about) },
 	// Regard: the photos stay the French ones; English gives the intro and one caption per photo.
 	regard: siteFr.regard && {
 		intro: siteEn?.regard?.intro || siteFr.regard.intro,

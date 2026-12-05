@@ -74,17 +74,29 @@
   ],
   "deliverables": [
     {
-      "src": "/images/cfr-1.png"
+      "src": "/images/cfr-1.png",
+      "mockup": "print",
+      "title": "Partager une vision",
+      "text": "Un atelier vision et KPI pour imaginer l'outil en 2028 et fixer des objectifs mesurables."
     },
     {
-      "src": "/images/cfr-2.png"
+      "src": "/images/cfr-2.png",
+      "mockup": "print",
+      "title": "De l'entretien au backlog",
+      "text": "Les interviews deviennent des parcours, puis des idées priorisées pour bâtir un backlog commun."
     },
     {
-      "src": "/images/cfr-3.jpg"
+      "src": "/images/cfr-3.jpg",
+      "mockup": "print",
+      "title": "Modéliser la vie d'une demande",
+      "text": "Workflows et statuts pour que chacun sache, à tout moment, où en est sa demande."
     },
     {
       "src": "/images/cfr-4.png",
-      "caption": "Après"
+      "caption": "Après",
+      "mockup": "stage",
+      "title": "Un tableau de bord par gestionnaire",
+      "text": "Statuts colorés, filtres et export : toutes les données en construction suivies dans une seule vue."
     }
   ],
   "testimonial": {
@@ -93,5 +105,102 @@
       "« L’ergonomie est claire »",
       "« Ca va faire une révolution pour la gestion de la demande. C’est très guidé. Ca va nous faire gagner du temps »"
     ]
+  },
+  "en": {
+    "meta": [
+      {
+        "label": "SECTEUR",
+        "value": "BANKING"
+      },
+      {
+        "label": "OUTILS",
+        "value": "Figma, FigmaJam, Teams"
+      },
+      {
+        "label": "EXPÉRIENCE",
+        "value": "UX/UI DESIGN"
+      },
+      {
+        "label": "ANNÉE",
+        "value": "2022"
+      },
+      {
+        "label": "CLIENT",
+        "value": "CRÉDIT AGRICOLE CIB"
+      }
+    ],
+    "context": [
+      "The project set out to digitise a process previously handled by hand (Excel, emails) with a central, collaborative solution that follows the whole life of a data request, from its creation to its delivery.",
+      "It was part of a wider data governance and traceability effort across the organisation."
+    ],
+    "keyPoints": [
+      {
+        "icon": "🔍",
+        "title": "Business problem",
+        "text": "A manual, fragmented process (Excel, emails) caused delays, errors and poor traceability in handling data requests."
+      },
+      {
+        "icon": "🛠️",
+        "title": "Actions taken",
+        "text": "Strategic scoping, vision & KPI workshops, user interviews, journey mapping, feature prioritisation, UX/UI design, prototyping and user testing."
+      },
+      {
+        "icon": "📈",
+        "title": "Results",
+        "text": "Shorter processing times, full traceability of requests, better data quality and strong user adoption thanks to a clear, structured experience."
+      }
+    ],
+    "scope": [
+      {
+        "text": "Clarifying needs with the client and stakeholders"
+      },
+      {
+        "text": "Vision and KPI workshop (fears and hopes, UX vision: a future news article, satisfaction KPIs)"
+      },
+      {
+        "text": "Interviews with the different users (data administrators, employees of the various entities)"
+      },
+      {
+        "text": "Interview synthesis as user journeys, user flows and wireframes"
+      },
+      {
+        "text": "Ideation and feature prioritisation workshop, prioritised feature backlog for the Requester and Manager profiles."
+      },
+      {
+        "text": "HD mockups, interactive prototypes"
+      },
+      {
+        "text": "Organising user tests"
+      },
+      {
+        "text": "Final presentation with a retrospective (for each main screen of the journey: actions and features, verbatims and questions for future improvements)"
+      }
+    ],
+    "deliverables": [
+      {
+        "title": "Sharing a vision",
+        "text": "A vision and KPI workshop to picture the tool in 2028 and set measurable goals."
+      },
+      {
+        "title": "From interview to backlog",
+        "text": "Interviews become journeys, then prioritised ideas that build a shared backlog."
+      },
+      {
+        "title": "Modelling the life of a request",
+        "text": "Workflows and statuses so everyone knows, at any time, where their request stands."
+      },
+      {
+        "caption": "After",
+        "title": "A dashboard for each manager",
+        "text": "Coloured statuses, filters and export: every dataset in progress tracked in one view."
+      }
+    ],
+    "testimonial": {
+      "heading": "user verbatims.",
+      "quotes": [
+        "“The ergonomics are clear”",
+        "“This will revolutionise how requests are handled. It’s very guided. It will save us time”"
+      ]
+    }
   }
 }

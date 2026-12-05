@@ -68,17 +68,29 @@
   ],
   "deliverables": [
     {
-      "src": "/images/inside-innovation-1.png"
+      "src": "/images/inside-innovation-1.png",
+      "mockup": "print",
+      "title": "Trois parcours, une plateforme",
+      "text": "Collaborateurs, équipe Innovation et comité : chaque profil a son parcours, maquetté écran par écran avant le design."
     },
     {
       "src": "/images/inside-innovation-2.png",
-      "caption": "Landing page"
+      "caption": "Landing page",
+      "mockup": "stage",
+      "title": "Donner envie d'innover",
+      "text": "La landing page met en avant les projets, les actualités et l'appel à idées du CACIB."
     },
     {
-      "src": "/images/inside-innovation-3.png"
+      "src": "/images/inside-innovation-3.png",
+      "mockup": "laptop",
+      "title": "Suivre une campagne d'idées",
+      "text": "Dates clés, étapes et compteurs : chaque campagne Ideact se lit d'un coup d'œil."
     },
     {
-      "src": "/images/inside-innovation-4.png"
+      "src": "/images/inside-innovation-4.png",
+      "mockup": "laptop",
+      "title": "Faire vivre l'écosystème",
+      "text": "Les événements de la communauté innovation, à portée de clic depuis la plateforme."
     }
   ],
   "testimonial": {
@@ -88,5 +100,97 @@
     ],
     "author": "Eric Bezançon",
     "role": "Responsable du Studio Pure Pixel CACIB"
+  },
+  "en": {
+    "meta": [
+      {
+        "label": "SECTEUR",
+        "value": "BANKING"
+      },
+      {
+        "label": "OUTILS",
+        "value": "Figma, FigmaJam, Teams, Agile methodology"
+      },
+      {
+        "label": "EXPÉRIENCE",
+        "value": "UX/UI DESIGN"
+      },
+      {
+        "label": "ANNÉE",
+        "value": "2022"
+      },
+      {
+        "label": "CLIENT",
+        "value": "CRÉDIT AGRICOLE CIB"
+      }
+    ],
+    "context": [
+      "As part of its innovation strategy, Crédit Agricole CIB wanted a true digital platform dedicated to innovation, to centralise, showcase and steer all its internal initiatives. Until then, projects and ideas were tracked in Excel files, PowerPoint decks or email threads, making the innovation pipeline heavy to manage and hard to read. Inside Inno set out to create a single collaborative tool, open to every employee, to submit, follow and promote their ideas, while giving the Innovation teams a consolidated view of the innovation funnel.",
+      "The home page also had to be a showcase of innovation at CACIB, presenting flagship projects, FinTech partnerships and employees' stories."
+    ],
+    "keyPoints": [
+      {
+        "icon": "🔍",
+        "title": "Business problem",
+        "text": "Innovation managed in fragments (Excel, PPT, emails), leaving CACIB with little visibility, traceability or control over its innovation pipeline."
+      },
+      {
+        "icon": "🛠️",
+        "title": "Actions taken",
+        "text": "User research and multi-profile functional scoping, prioritisation and co-creation workshops, journeys and navigation, UX/UI design of the portal and the innovation landing page, interactive prototyping and user testing."
+      },
+      {
+        "icon": "📈",
+        "title": "Results",
+        "text": "A collaborative platform covering the whole life of an idea, a consolidated view of the funnel for the committee, better decisions and employee engagement, and an institutional showcase aligned with the CACIB Design System."
+      }
+    ],
+    "scope": [
+      {
+        "text": "User research and functional scoping: the specific needs of three profiles (Employees, Innovation staff, Committee)."
+      },
+      {
+        "text": "User journeys and key use cases: submitting ideas, tracking status, validation, archiving, innovation funnel indicators."
+      },
+      {
+        "text": "Prioritisation and co-creation workshops"
+      },
+      {
+        "text": "Content and navigation structure: a home page that showcases innovation (news, projects, events, partnerships)."
+      },
+      {
+        "text": "UX/UI design of the portal, consistent with the CACIB Design System."
+      },
+      {
+        "text": "Interactive prototype and user testing with stakeholders."
+      }
+    ],
+    "deliverables": [
+      {
+        "title": "Three journeys, one platform",
+        "text": "Employees, the Innovation team and the committee: each profile has its own journey, wireframed screen by screen before design."
+      },
+      {
+        "caption": "Landing page",
+        "title": "Making people want to innovate",
+        "text": "The landing page showcases CACIB's projects, news and call for ideas."
+      },
+      {
+        "title": "Following an idea campaign",
+        "text": "Key dates, stages and counters: each Ideact campaign reads at a glance."
+      },
+      {
+        "title": "Bringing the ecosystem to life",
+        "text": "The innovation community's events, one click away from the platform."
+      }
+    ],
+    "testimonial": {
+      "heading": "testimonial.",
+      "quotes": [
+        "Elise worked for several years at Pure Pixel, the design studio I created within Crédit Agricole's investment bank, CACIB. Our collaboration went very well and I can only recommend Elise for her professionalism, her high UX/UI standards and her good humour."
+      ],
+      "author": "Eric Bezançon",
+      "role": "Head of Studio Pure Pixel, CACIB"
+    }
   }
 }

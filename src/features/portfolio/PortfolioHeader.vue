@@ -2,6 +2,7 @@
 import { ref } from 'vue';
 import { RouterLink } from 'vue-router';
 import { UiIconButton } from '@/ui';
+import { t } from './portfolio.i18n';
 
 const menuOpen = ref(false);
 </script>
@@ -11,7 +12,7 @@ const menuOpen = ref(false);
 		<RouterLink :to="{ name: 'PortfolioHome' }" :class="$style.logo" @click="menuOpen = false">xπ</RouterLink>
 		<nav v-if="menuOpen" :class="$style.nav">
 			<RouterLink :to="{ name: 'PortfolioHome', hash: '#realisations' }" @click="menuOpen = false">
-				Mes réalisations
+				{{ t('Mes réalisations', 'My work') }}
 			</RouterLink>
 			<RouterLink :to="{ name: 'PortfolioHome', hash: '#contact' }" @click="menuOpen = false">
 				Contact
@@ -21,7 +22,7 @@ const menuOpen = ref(false);
 			:icon="menuOpen ? 'x' : 'menu'"
 			variant="ghost"
 			size="large"
-			:aria-label="menuOpen ? 'Fermer le menu' : 'Ouvrir le menu'"
+			:aria-label="menuOpen ? t('Fermer le menu', 'Close menu') : t('Ouvrir le menu', 'Open menu')"
 			@click="menuOpen = !menuOpen"
 		/>
 	</header>

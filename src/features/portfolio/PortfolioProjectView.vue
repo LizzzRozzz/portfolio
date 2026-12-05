@@ -1,12 +1,18 @@
 <script setup lang="ts">
 import './theme.css';
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
-import { RouterLink } from 'vue-router';
+import { RouterLink, useRoute } from 'vue-router';
 import { UiAvatar, UiButton, UiIcon, UiIconButton } from '@/ui';
+import PortfolioMockup from './PortfolioMockup.vue';
+import { portfolioLang, setPortfolioLang, t } from './portfolio.i18n';
 import PortfolioProjectCard from './PortfolioProjectCard.vue';
 import { findPortfolioProject, portfolioProfile, portfolioProjects } from './portfolio.data';
 
 const props = defineProps<{ slug: string }>();
+
+const route = useRoute();
+const look = computed(() => String(route.query.look ?? 'night'));
+const tilted = computed(() => look.value === 'tilt' || look.value === 'night');
 
 const root = ref<HTMLElement | null>(null);
 const project = computed(() => findPortfolioProject(props.slug));
@@ -16,10 +22,10 @@ const others = computed(() => portfolioProjects.filter((p) => p.slug !== props.s
 const metaOf = (label: string) => project.value?.meta.find((m) => m.label === label)?.value ?? '';
 const facts = computed(() =>
 	[
-		{ label: 'Client', value: metaOf('CLIENT') },
-		{ label: 'Secteur', value: metaOf('SECTEUR') },
-		{ label: 'Année', value: metaOf('ANNÉE') },
-		{ label: 'Rôle', value: metaOf('EXPÉRIENCE') },
+		{ label: t('Client', 'Client'), value: metaOf('CLIENT') },
+		{ label: t('Secteur', 'Sector'), value: metaOf('SECTEUR') },
+		{ label: t('Année', 'Year'), value: metaOf('ANNÉE') },
+		{ label: t('Rôle', 'Role'), value: metaOf('EXPÉRIENCE') },
 	].filter((f) => f.value),
 );
 const tools = computed(() =>
@@ -34,11 +40,11 @@ const sections = computed(() => {
 	const p = project.value;
 	if (!p) return [];
 	return [
-		{ id: 'contexte', label: 'Contexte' },
-		{ id: 'retenir', label: 'À retenir' },
-		p.scope.length ? { id: 'intervention', label: 'Intervention' } : null,
-		{ id: 'livrables', label: 'Livrables' },
-		p.testimonial ? { id: 'temoignage', label: 'Témoignage' } : null,
+		{ id: 'contexte', label: t('Contexte', 'Context') },
+		{ id: 'retenir', label: t('À retenir', 'Key points') },
+		p.scope.length ? { id: 'intervention', label: t('Intervention', 'Scope') } : null,
+		{ id: 'livrables', label: t('Livrables', 'Deliverables') },
+		p.testimonial ? { id: 'temoignage', label: t('Témoignage', 'Testimonial') } : null,
 	].filter((s): s is { id: string; label: string } => !!s);
 });
 const active = ref('contexte');
@@ -123,15 +129,16 @@ watch(
 				<nav :class="$style.top">
 					<RouterLink :to="{ name: 'PortfolioHome' }" :class="$style.logo">xπ</RouterLink>
 					<div :class="$style.topLinks">
-						<RouterLink :to="{ name: 'PortfolioHome', hash: '#realisations' }">Réalisations</RouterLink>
+						<RouterLink :to="{ name: 'PortfolioHome', hash: '#realisations' }">{{ t('Réalisations', 'Work') }}</RouterLink>
 						<RouterLink :to="{ name: 'PortfolioHome', hash: '#contact' }">Contact</RouterLink>
+						<button type="button" :class="$style.langSwitch" data-test-id="portfolio-lang" :aria-label="t('Read in English', 'Lire en français')" @click="setPortfolioLang(portfolioLang === 'fr' ? 'en' : 'fr')">{{ portfolioLang === 'fr' ? 'EN' : 'FR' }}</button>
 					</div>
 				</nav>
 				<div :class="$style.heroBody">
 					<RouterLink :to="{ name: 'PortfolioHome', hash: '#realisations' }" :class="$style.back">
-						<UiIcon icon="arrow-left" size="small" /> Toutes les réalisations
+						<UiIcon icon="arrow-left" size="small" /> {{ t('Toutes les réalisations', 'All work') }}
 					</RouterLink>
-					<p :class="$style.kicker">Étude de cas {{ String(index + 1).padStart(2, '0') }} / {{ portfolioProjects.length }}</p>
+					<p :class="$style.kicker">{{ t('Étude de cas', 'Case study') }} {{ String(index + 1).padStart(2, '0') }} / {{ portfolioProjects.length }}</p>
 					<h1 :class="$style.title">{{ project.title }}</h1>
 					<dl :class="$style.facts">
 						<div v-for="fct in facts" :key="fct.label">
@@ -143,8 +150,8 @@ watch(
 			</header>
 
 			<div :class="$style.layout">
-				<aside :class="$style.toc" aria-label="Sommaire">
-					<p :class="$style.tocLabel">Sommaire</p>
+				<aside :class="$style.toc" :aria-label="t('Sommaire', 'Contents')">
+					<p :class="$style.tocLabel">{{ t('Sommaire', 'Contents') }}</p>
 					<button
 						v-for="s in sections"
 						:key="s.id"
@@ -156,19 +163,19 @@ watch(
 						{{ s.label }}
 					</button>
 					<div v-if="tools.length" :class="$style.tools">
-						<p :class="$style.tocLabel">Outils & méthodes</p>
+						<p :class="$style.tocLabel">{{ t('Outils & méthodes', 'Tools & methods') }}</p>
 						<span v-for="t in tools" :key="t">{{ t }}</span>
 					</div>
 				</aside>
 
 				<main :class="$style.content">
 					<section id="contexte" :class="$style.section">
-						<h2 :class="$style.h2"><span>01</span> Contexte</h2>
+						<h2 :class="$style.h2"><span>01</span> {{ t('Contexte', 'Context') }}</h2>
 						<p v-for="(p, i) in project.context" :key="i" :class="[$style.p, i === 0 && $style.lead]">{{ p }}</p>
 					</section>
 
 					<section id="retenir" :class="$style.section">
-						<h2 :class="$style.h2"><span>02</span> Ce qu'il faut retenir</h2>
+						<h2 :class="$style.h2"><span>02</span> {{ t("Ce qu'il faut retenir", 'Key takeaways') }}</h2>
 						<div :class="$style.points">
 							<article v-for="point in project.keyPoints" :key="point.title" :class="$style.point">
 								<span :class="$style.pointIcon">{{ point.icon }}</span>
@@ -179,7 +186,7 @@ watch(
 					</section>
 
 					<section v-if="project.scope.length" id="intervention" :class="$style.section">
-						<h2 :class="$style.h2"><span>03</span> Domaine d'intervention</h2>
+						<h2 :class="$style.h2"><span>03</span> {{ t("Domaine d'intervention", 'Scope of work') }}</h2>
 						<p v-if="project.scopeIntro" :class="$style.p">{{ project.scopeIntro }}</p>
 						<ul :class="$style.scope">
 							<li v-for="(item, i) in project.scope" :key="i">
@@ -190,19 +197,64 @@ watch(
 					</section>
 
 					<section id="livrables" :class="$style.section">
-						<h2 :class="$style.h2"><span>{{ project.scope.length ? '04' : '03' }}</span> Livrables</h2>
-						<div :class="$style.gallery">
+						<h2 :class="$style.h2"><span>{{ project.scope.length ? '04' : '03' }}</span> {{ t('Livrables', 'Deliverables') }}</h2>
+						<button
+							type="button"
+							:class="$style.cover"
+							:data-look="look"
+							data-test-id="portfolio-deliverables-cover"
+							@click="lightbox = 0"
+						>
+							<svg :class="$style.deco" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+								<polyline points="0,84 18,84 24,76 58,76 64,68 100,68" />
+								<polyline points="62,0 62,10 70,16 70,30" />
+							</svg>
+							<span :class="$style.coverText">
+								<span :class="$style.slideNum">{{ project.deliverables.length }} {{ t('livrables', 'deliverables') }}</span>
+								<strong :class="$style.coverTitle">{{ project.title }}</strong>
+								<span :class="$style.slideBody">{{ metaOf('SECTEUR') || metaOf('CLIENT') }}</span>
+							</span>
+							<span :class="$style.iso" aria-hidden="true">
+								<span
+									v-for="(image, i) in project.deliverables.slice(0, 3)"
+									:key="i"
+									:class="$style.isoCard"
+									:style="{ '--i': i }"
+								>
+									<img :src="image.src" alt="" />
+								</span>
+							</span>
+						</button>
+						<div :class="$style.slides" :data-look="look">
 							<button
 								v-for="(image, i) in project.deliverables"
 								:key="i"
 								type="button"
-								:class="[$style.shot, i === 0 && $style.shotWide]"
+								:class="[$style.slide, i % 2 === 1 && $style.slideFlip]"
 								:data-test-id="`portfolio-deliverable-${i}`"
 								@click="lightbox = i"
 							>
-								<img :src="image.src" :alt="image.caption ?? project.title" loading="lazy" />
-								<span v-if="image.caption" :class="$style.shotCaption">{{ image.caption }}</span>
-								<span :class="$style.zoom">Agrandir</span>
+								<svg :class="$style.deco" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+									<polyline v-if="i % 2" points="100,18 80,18 74,26 46,26" />
+									<polyline v-else points="0,18 20,18 26,26 54,26" />
+								</svg>
+								<span :class="$style.slideVisual">
+									<span :class="$style.slideDevice">
+										<PortfolioMockup
+											:src="image.src"
+											:alt="image.title ?? image.caption ?? project.title"
+											:kind="image.mockup"
+											:tilt="tilted ? (i % 2 ? 'left' : 'right') : undefined"
+											bare
+										/>
+									</span>
+								</span>
+								<span :class="$style.slideText">
+									<span :class="$style.slideNum">{{ String(i + 1).padStart(2, '0') }}{{ image.caption ? ` · ${image.caption}` : '' }}</span>
+									<strong :class="$style.slideTitle">{{ image.title ?? image.caption ?? project.title }}</strong>
+									<span v-if="image.text" :class="$style.slideBody">{{ image.text }}</span>
+									<span :class="$style.slideCta">{{ t('Agrandir', 'Enlarge') }} <UiIcon icon="arrow-right" size="small" /></span>
+								</span>
 							</button>
 						</div>
 					</section>
@@ -236,19 +288,19 @@ watch(
 				:style="{ backgroundImage: `url(${nextProject.cover})` }"
 				data-test-id="portfolio-next-project"
 			>
-				<span :class="$style.nextLabel">Projet suivant</span>
+				<span :class="$style.nextLabel">{{ t('Projet suivant', 'Next project') }}</span>
 				<span :class="$style.nextTitle">{{ nextProject.title }} <UiIcon icon="arrow-right" size="xlarge" /></span>
 			</RouterLink>
 
 			<section :class="$style.more">
-				<h2 :class="$style.h2">Plus à découvrir</h2>
+				<h2 :class="$style.h2">{{ t('Plus à découvrir', 'More to explore') }}</h2>
 				<div :class="$style.moreGrid">
 					<PortfolioProjectCard v-for="other in others" :key="other.slug" :project="other" compact />
 				</div>
 				<div :class="$style.cta">
-					<p>Un projet immersif ou une application métier à concevoir ?</p>
+					<p>{{ t('Un projet immersif ou une application métier à concevoir ?', 'An immersive project or a business app to design?') }}</p>
 					<UiButton variant="solid" size="large" :class="$style.light" :href="`mailto:${portfolioProfile.email}`">
-						Écrire à Elise
+						{{ t('Écrire à Elise', 'Email Elise') }}
 					</UiButton>
 				</div>
 			</section>
@@ -263,22 +315,22 @@ watch(
 					data-test-id="portfolio-lightbox"
 					@click.self="lightbox = null"
 				>
-					<UiIconButton icon="x" variant="ghost" size="large" :class="[$style.lbBtn, $style.lbClose]" aria-label="Fermer" @click="lightbox = null" />
-					<UiIconButton icon="arrow-left" variant="ghost" size="large" :class="[$style.lbBtn, $style.lbPrev]" aria-label="Précédent" @click="step(-1)" />
+					<UiIconButton icon="x" variant="ghost" size="large" :class="[$style.lbBtn, $style.lbClose]" :aria-label="t('Fermer', 'Close')" @click="lightbox = null" />
+					<UiIconButton icon="arrow-left" variant="ghost" size="large" :class="[$style.lbBtn, $style.lbPrev]" :aria-label="t('Précédent', 'Previous')" @click="step(-1)" />
 					<figure :class="$style.lbFigure">
 						<img :src="shown.src" :alt="shown.caption ?? project.title" />
 						<figcaption>
 							{{ shown.caption ?? project.title }} · {{ (lightbox ?? 0) + 1 }} / {{ project.deliverables.length }}
 						</figcaption>
 					</figure>
-					<UiIconButton icon="arrow-right" variant="ghost" size="large" :class="[$style.lbBtn, $style.lbNext]" aria-label="Suivant" @click="step(1)" />
+					<UiIconButton icon="arrow-right" variant="ghost" size="large" :class="[$style.lbBtn, $style.lbNext]" :aria-label="t('Suivant', 'Next')" @click="step(1)" />
 				</div>
 			</Transition>
 		</template>
 
 		<section v-else :class="$style.missing">
-			<h2 :class="$style.h2">Projet introuvable.</h2>
-			<UiButton @click="$router.push({ name: 'PortfolioHome' })">Retour aux réalisations</UiButton>
+			<h2 :class="$style.h2">{{ t('Projet introuvable.', 'Project not found.') }}</h2>
+			<UiButton @click="$router.push({ name: 'PortfolioHome' })">{{ t('Retour aux réalisations', 'Back to work') }}</UiButton>
 		</section>
 	</div>
 </template>
@@ -615,66 +667,227 @@ watch(
 	color: var(--accent);
 }
 
-.gallery {
+// Deliverables as presentation slides: a light board per visual, the device turned toward its story.
+.cover,
+.slide {
+	--board-ink: #13204a;
+	position: relative;
 	display: grid;
-	grid-template-columns: 1fr 1fr;
-	gap: var(--spacing--md);
+	align-items: center;
+	width: 100%;
+	padding: 0;
+	border: 0;
+	border-radius: 28px;
+	overflow: hidden;
+	isolation: isolate;
+	background: radial-gradient(90% 90% at 25% 15%, #f8fafc 0%, #e9edf3 60%, #dfe4ec 100%);
+	color: var(--board-ink);
+	font: inherit;
+	text-align: left;
+	cursor: zoom-in;
+
+	// Dot texture in a corner.
+	&::before {
+		content: '';
+		position: absolute;
+		right: 4%;
+		bottom: 6%;
+		z-index: -1;
+		width: 22%;
+		height: 26%;
+		background-image: radial-gradient(rgba(19, 32, 74, 0.16) 1.2px, transparent 1.4px);
+		background-size: 14px 14px;
+	}
 }
 
-.shot {
-	position: relative;
+.cover {
+	grid-template-columns: 40% 1fr;
+	aspect-ratio: 16 / 9;
+	margin-bottom: var(--spacing--lg);
+}
+
+.coverText {
 	display: flex;
 	flex-direction: column;
-	gap: var(--spacing--2xs);
-	padding: var(--spacing--md);
-	border: 1px solid var(--border-color);
-	border-radius: var(--radius--xl);
-	background: rgba(255, 255, 255, 0.03);
-	color: inherit;
-	font: inherit;
-	cursor: zoom-in;
-	transition: border-color var(--duration--snappy) ease;
-
-	img {
-		width: 100%;
-		height: 300px;
-		object-fit: contain;
-	}
-
-	&:hover {
-		border-color: color-mix(in srgb, var(--accent) 90%, transparent);
-
-		.zoom {
-			opacity: 1;
-		}
-	}
+	gap: var(--spacing--xs);
+	padding-left: 56px;
 }
 
-.shotWide {
-	grid-column: 1 / -1;
-
-	img {
-		height: 460px;
-	}
+.coverTitle {
+	font-size: 64px;
+	line-height: 1.05;
+	font-weight: 800;
+	letter-spacing: -0.04em;
+	color: var(--board-ink);
 }
 
-.shotCaption {
-	font-size: var(--font-size--sm);
-	color: var(--text-color--subtler);
-}
-
-.zoom {
+// Isometric stack of the first deliverables.
+.iso {
 	position: absolute;
-	top: var(--spacing--sm);
-	right: var(--spacing--sm);
-	padding: 2px var(--spacing--2xs);
-	border-radius: var(--radius--full);
-	background: white;
-	color: black;
-	font-size: var(--font-size--3xs);
-	font-weight: var(--font-weight--medium);
-	opacity: 0;
+	top: 50%;
+	right: -8%;
+	width: 68%;
+	aspect-ratio: 1.3;
+	transform: translateY(-46%) rotateX(54deg) rotateZ(-36deg);
+	transform-style: preserve-3d;
+	pointer-events: none;
+}
+
+.isoCard {
+	position: absolute;
+	left: calc(var(--i) * 15%);
+	top: calc(var(--i) * -12%);
+	width: 64%;
+	aspect-ratio: 16 / 10;
+	padding: 1.2%;
+	border-radius: 10px;
+	background: #fff;
+	box-shadow: -18px 26px 40px -10px rgba(19, 32, 74, 0.35);
+	transform: translateZ(calc(var(--i) * 46px));
+	transition: transform 500ms ease;
+
+	img {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: top center;
+		border-radius: 6px;
+	}
+}
+
+.cover:hover .isoCard {
+	transform: translateZ(calc(var(--i) * 70px));
+}
+
+.slides {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing--lg);
+}
+
+.slide {
+	grid-template-columns: 58% 42%;
+	aspect-ratio: 16 / 10;
+}
+
+.slideFlip {
+	grid-template-columns: 42% 58%;
+
+	.slideVisual {
+		order: 2;
+	}
+
+	.slideDevice {
+		inset: 8% -14% 8% 0;
+	}
+
+	.slideText {
+		padding: 0 var(--spacing--xs) 0 56px;
+	}
+}
+
+.slideVisual {
+	position: relative;
+	height: 100%;
+}
+
+// Wider than its half: the device bleeds off the slide's edge.
+.slideDevice {
+	position: absolute;
+	inset: 8% 0 8% -14%;
+}
+
+.slideText {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing--xs);
+	padding: 0 56px 0 var(--spacing--xs);
+}
+
+.slideNum {
+	font-size: var(--font-size--2xs);
+	font-weight: var(--font-weight--bold);
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--accent-strong);
+}
+
+.slideTitle {
+	font-size: 34px;
+	line-height: 1.08;
+	font-weight: 800;
+	letter-spacing: -0.025em;
+	color: var(--board-ink);
+}
+
+.slideBody {
+	max-width: 34ch;
+	font-size: var(--font-size--md);
+	line-height: 1.6;
+	color: #4a5878;
+}
+
+.slideCta {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--spacing--4xs);
+	margin-top: var(--spacing--2xs);
+	font-size: var(--font-size--xs);
+	font-weight: var(--font-weight--bold);
+	color: var(--board-ink);
+	opacity: 0.5;
 	transition: opacity var(--duration--snappy) ease;
+}
+
+.slide:hover .slideCta {
+	opacity: 1;
+}
+
+.deco {
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+
+	polyline {
+		fill: none;
+		stroke: var(--accent-strong);
+		stroke-width: 1.5;
+		vector-effect: non-scaling-stroke;
+		opacity: 0.55;
+	}
+}
+
+@media (max-width: 900px) {
+	.cover,
+	.slide,
+	.slideFlip {
+		grid-template-columns: 1fr;
+		aspect-ratio: auto;
+	}
+
+	.slideVisual {
+		height: 320px;
+		order: 0 !important;
+	}
+
+	.slideDevice,
+	.slideFlip .slideDevice {
+		inset: 4%;
+	}
+
+	.slideText,
+	.slideFlip .slideText,
+	.coverText {
+		padding: var(--spacing--lg);
+	}
+
+	.iso {
+		display: none;
+	}
 }
 
 .testimonial {
@@ -861,5 +1074,65 @@ watch(
 :global(.lb-enter-from),
 :global(.lb-leave-to) {
 	opacity: 0;
+}
+
+
+// Presentation looks, picked with ?look=: tilt (default), flat, iso, night.
+.slides[data-look='flat'] .slide {
+	background: linear-gradient(160deg, #f6f3ee, #ebe5dc);
+}
+
+.slides[data-look='flat'] .slideDevice,
+.slides[data-look='flat'] .slideFlip .slideDevice {
+	inset: 10% 6%;
+}
+
+.slides[data-look='iso'] .slide {
+	background: radial-gradient(90% 90% at 30% 20%, #f5f3ff, #e7e3f8 60%, #dcd6f2);
+}
+
+.slides[data-look='iso'] .slideDevice,
+.slides[data-look='iso'] .slideFlip .slideDevice {
+	inset: 4% 2%;
+	transform: rotateX(48deg) rotateZ(-30deg) scale(0.92);
+	transform-style: preserve-3d;
+}
+
+.slides[data-look='iso'] .slideFlip .slideDevice {
+	transform: rotateX(48deg) rotateZ(30deg) scale(0.92);
+}
+
+.slides[data-look='night'] .slide,
+.cover[data-look='night'] {
+	--board-ink: #fff;
+	background: radial-gradient(90% 90% at 25% 15%, #24357a, #13204a 60%, #0b1433);
+}
+
+.slides[data-look='night'] .slideBody,
+.cover[data-look='night'] .slideBody {
+	color: rgba(255, 255, 255, 0.7);
+}
+
+.slides[data-look='night'] .slide::before,
+.cover[data-look='night']::before {
+	opacity: 0.25;
+}
+
+// FR / EN switch beside the nav links.
+.langSwitch {
+	padding: 2px 10px;
+	border: 1px solid rgba(255, 255, 255, 0.35);
+	border-radius: 999px;
+	background: none;
+	color: inherit;
+	font: inherit;
+	font-size: var(--font-size--2xs);
+	font-weight: var(--font-weight--bold);
+	letter-spacing: 0.08em;
+	cursor: pointer;
+
+	&:hover {
+		background: rgba(255, 255, 255, 0.12);
+	}
 }
 </style>

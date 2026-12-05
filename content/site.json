@@ -50,5 +50,54 @@
       }
     ]
   },
-  "contactTitle": "Un projet VR, AR ou une installation interactive ? Parlons-en."
+  "contactTitle": "Un projet VR, AR ou une installation interactive ? Parlons-en.",
+  "en": {
+    "profile": {
+      "headline": "UX/UI designer with 8 years designing business applications for large companies (banking, energy, industry).",
+      "intro": "From user research to delivery. Now specialised in immersive experiences.",
+      "discipline": "UX/UI Design"
+    },
+    "positioning": {
+      "kicker": "UX/UI Designer · Immersive project lead",
+      "headline": "UX/UI designer and immersive experience project lead: I design and run VR, AR and interactive experiences.",
+      "intro": "8 years making complex tools simple for large companies. I bring that UX rigour to 3D and spatial worlds."
+    },
+    "pillars": [
+      {
+        "title": "Guide without losing anyone",
+        "text": "Onboarding, landmarks and visual feedback so users always know where they are and what to do."
+      },
+      {
+        "title": "Test early, in context",
+        "text": "Immersive prototypes and user tests from the first weeks, as on my business projects."
+      },
+      {
+        "title": "Run it end to end",
+        "text": "Scoping, planning, budget and coordinating 3D studios, developers and business teams, all the way to launch."
+      }
+    ],
+    "comingSoon": {
+      "title": "My first immersive projects are coming.",
+      "text": "Two projects are being designed. Their case studies will be published here as soon as they are ready.",
+      "items": [
+        {
+          "title": "Immersive project · VR",
+          "tags": [
+            "Virtual reality",
+            "User journey"
+          ],
+          "hue": 265
+        },
+        {
+          "title": "Immersive project · AR",
+          "tags": [
+            "Augmented reality",
+            "Spatial interfaces"
+          ],
+          "hue": 200
+        }
+      ]
+    },
+    "contactTitle": "A VR or AR project, or an interactive installation? Let's talk."
+  }
 }

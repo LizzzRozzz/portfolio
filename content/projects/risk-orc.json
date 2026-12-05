@@ -77,16 +77,28 @@
   "deliverables": [
     {
       "src": "/images/risk-orc-1.png",
-      "caption": "Tableau de bord"
+      "caption": "Tableau de bord",
+      "mockup": "stage",
+      "title": "La vue d'ensemble des risques",
+      "text": "Un tableau de bord qui rassemble les risques opérationnels sur un seul écran."
     },
     {
-      "src": "/images/risk-orc-2.png"
+      "src": "/images/risk-orc-2.png",
+      "mockup": "print",
+      "title": "Même les erreurs ont du caractère",
+      "text": "Des pages d'erreur et de maintenance illustrées, qui rassurent et ramènent vers l'accueil."
     },
     {
-      "src": "/images/risk-orc-3.png"
+      "src": "/images/risk-orc-3.png",
+      "mockup": "print",
+      "title": "Raconter le programme",
+      "text": "L'infographie des faits et chiffres 2018 : 22 sprints, 6 projets, deux équipes entre Paris et Bucarest."
     },
     {
-      "src": "/images/risk-orc-4.png"
+      "src": "/images/risk-orc-4.png",
+      "mockup": "print",
+      "title": "Une identité par produit",
+      "text": "Six logos d'une même famille pour reconnaître chaque application du programme Risk ORC."
     }
   ],
   "testimonial": {
@@ -96,5 +108,105 @@
     ],
     "author": "Moussa Aliouche",
     "role": "Responsable UX/UI - Team Leader chez BNP PARIBAS ITG Production"
+  },
+  "en": {
+    "meta": [
+      {
+        "label": "SECTEUR",
+        "value": "BANKING"
+      },
+      {
+        "label": "OUTILS",
+        "value": "Sketch, Illustrator, Photoshop, Agile (SAFe), international team"
+      },
+      {
+        "label": "EXPÉRIENCE",
+        "value": "UX/UI DESIGN"
+      },
+      {
+        "label": "ANNÉE",
+        "value": "2018"
+      },
+      {
+        "label": "CLIENT",
+        "value": "BNP PARIBAS"
+      }
+    ],
+    "context": [
+      "As part of redesigning BNP Paribas's operational risk information system, the goal was a robust, integrated tool able to centralise, connect and automate operational risk management, while fixing the limits of the tools used on the trading floors, following recommendations from the ECB and a BCG audit."
+    ],
+    "keyPoints": [
+      {
+        "icon": "🔍",
+        "title": "Business problem",
+        "text": "Operational risk tools that were fragmented, hard to use and poorly connected, exposing the bank to higher operational and regulatory risk (ECB recommendations & BCG audit)."
+      },
+      {
+        "icon": "🛠️",
+        "title": "Actions taken",
+        "text": "Programme-wide UX/UI design: business workshops, personas and journeys, user stories with the BAs, mockups and prototypes, governance of the BNP Paribas brand guidelines and support for technical teams in Agile at scale."
+      },
+      {
+        "icon": "📈",
+        "title": "Results / Impact",
+        "text": "8 consistent, connected applications rolled out, unified brand guidelines adopted, interfaces users found intuitive, fewer human errors and a measurable gain in reliability, operational efficiency and regulatory compliance."
+      }
+    ],
+    "scope": [
+      {
+        "text": "Extended the brand guidelines to BNP Paribas requirements, for visual consistency and more readable tools."
+      },
+      {
+        "text": "Checked the guidelines were followed across the whole programme."
+      },
+      {
+        "text": "Prepared and ran collaborative workshops with business teams and users to gather their needs."
+      },
+      {
+        "text": "Personas and user journeys."
+      },
+      {
+        "text": "Wrote user stories with the business analysts."
+      },
+      {
+        "text": "Mockups and interactive prototypes."
+      },
+      {
+        "text": "Supported the technical teams implementing the UX/UI, so the interfaces fit smoothly with existing systems."
+      },
+      {
+        "text": "Design reviews with developers."
+      },
+      {
+        "text": "Applied Agile at scale across every team of the programme."
+      }
+    ],
+    "deliverables": [
+      {
+        "caption": "Dashboard",
+        "title": "The big picture of risk",
+        "text": "A dashboard that brings operational risks together on a single screen."
+      },
+      {
+        "title": "Even errors have character",
+        "text": "Illustrated error and maintenance pages that reassure and lead back home."
+      },
+      {
+        "title": "Telling the programme’s story",
+        "text": "The 2018 facts & figures infographic: 22 sprints, 6 projects, two teams between Paris and Bucharest."
+      },
+      {
+        "title": "An identity for each product",
+        "text": "Six logos from one family to recognise each application of the Risk ORC programme."
+      }
+    ],
+    "testimonial": {
+      "heading": "testimonial.",
+      "quotes": [
+        "For a year, she took part in redesigning the operational risk IS at BNPP as a UX/UI designer. Her work, including a component library and compliant brand guidelines, was praised when the 8 applications were rolled out. She also supported the technical teams and ran workshops to gather user needs, with user-friendly interfaces that were widely acclaimed."
+      ],
+      "author": "Moussa Aliouche",
+      "role": "Head of UX/UI - Team Leader at BNP PARIBAS ITG Production"
+    }
   }
 }

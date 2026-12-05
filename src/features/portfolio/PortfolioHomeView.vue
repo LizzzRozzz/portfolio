@@ -9,6 +9,7 @@ import { RouterLink } from 'vue-router';
 import { UiButton, UiIconButton } from '@/ui';
 import type { PortfolioProject } from './portfolio.data';
 import PortfolioComingSoon from './PortfolioComingSoon.vue';
+import { portfolioLang, setPortfolioLang, t } from './portfolio.i18n';
 import { portfolioProfile as profile, portfolioProjects, portfolioSite } from './portfolio.data';
 
 const route = useRoute();
@@ -29,12 +30,12 @@ const clipboard = useClipboard();
 const { showToast } = useToast();
 async function copyEmail() {
 	await clipboard.copy(profile.email);
-	showToast({ type: 'success', title: 'Email copié', message: profile.email });
+	showToast({ type: 'success', title: t('Email copié', 'Email copied'), message: profile.email });
 }
 const metaOf = (p: PortfolioProject, label: string) => p.meta.find((m) => m.label === label)?.value ?? '';
 
-const positioning = portfolioSite.positioning;
-const pillars = portfolioSite.pillars;
+const positioning = computed(() => portfolioSite.positioning);
+const pillars = computed(() => portfolioSite.pillars);
 
 // Featured project in the hero rotates on its own until the visitor picks one.
 const current = ref(0);
@@ -63,8 +64,9 @@ const scrollStrip = (dir: 1 | -1) => strip.value?.scrollBy({ left: dir * 520, be
 			<header :class="$style.top">
 				<RouterLink :to="{ name: 'PortfolioHome' }" :class="$style.logo">xπ</RouterLink>
 				<nav :class="$style.nav">
-					<RouterLink :to="{ name: 'PortfolioHome', hash: '#realisations' }">Réalisations</RouterLink>
+					<RouterLink :to="{ name: 'PortfolioHome', hash: '#realisations' }">{{ t('Réalisations', 'Work') }}</RouterLink>
 					<RouterLink :to="{ name: 'PortfolioHome', hash: '#contact' }">Contact</RouterLink>
+					<button type="button" :class="$style.langSwitch" data-test-id="portfolio-lang" :aria-label="t('Read in English', 'Lire en français')" @click="setPortfolioLang(portfolioLang === 'fr' ? 'en' : 'fr')">{{ portfolioLang === 'fr' ? 'EN' : 'FR' }}</button>
 				</nav>
 			</header>
 
@@ -75,7 +77,7 @@ const scrollStrip = (dir: 1 | -1) => strip.value?.scrollBy({ left: dir * 520, be
 					<p :class="$style.headline">{{ positioning.headline }}</p>
 				</div>
 				<div :class="$style.featured">
-					<span :class="$style.featLabel">Projet à la une · {{ metaOf(featured, 'CLIENT') }}</span>
+					<span :class="$style.featLabel">{{ t('Projet à la une', 'Featured project') }} · {{ metaOf(featured, 'CLIENT') }}</span>
 					<span :class="$style.featTitle">{{ featured.title }}</span>
 					<UiButton
 						variant="solid"
@@ -84,12 +86,12 @@ const scrollStrip = (dir: 1 | -1) => strip.value?.scrollBy({ left: dir * 520, be
 						data-test-id="portfolio-featured-cta"
 						@click="$router.push({ name: 'PortfolioProject', params: { slug: featured.slug } })"
 					>
-						Découvrir le projet
+						{{ t('Découvrir le projet', 'View the project') }}
 					</UiButton>
 				</div>
 			</div>
 
-			<ol :class="$style.tabs" aria-label="Projets à la une">
+			<ol :class="$style.tabs" :aria-label="t('Projets à la une', 'Featured projects')">
 				<li v-for="(p, i) in portfolioProjects" :key="p.slug">
 					<button
 						type="button"
@@ -106,7 +108,7 @@ const scrollStrip = (dir: 1 | -1) => strip.value?.scrollBy({ left: dir * 520, be
 		</section>
 
 		<section :class="$style.pillars" data-test-id="portfolio-immersive-pillars">
-			<h2>ce que j'apporte à l'immersif.</h2>
+			<h2>{{ t("ce que j'apporte à l'immersif.", 'what I bring to immersive.') }}</h2>
 			<p :class="$style.pillarsIntro">{{ positioning.intro }}</p>
 			<ol>
 				<li v-for="(pl, i) in pillars" :key="pl.title">
@@ -121,10 +123,10 @@ const scrollStrip = (dir: 1 | -1) => strip.value?.scrollBy({ left: dir * 520, be
 
 		<section id="realisations" :class="$style.works">
 			<div :class="$style.worksHead">
-				<h2>toutes mes réalisations.</h2>
+				<h2>{{ t('toutes mes réalisations.', 'all my work.') }}</h2>
 				<div :class="$style.arrows">
-					<UiIconButton icon="arrow-left" variant="outline" aria-label="Précédent" @click="scrollStrip(-1)" />
-					<UiIconButton icon="arrow-right" variant="outline" aria-label="Suivant" @click="scrollStrip(1)" />
+					<UiIconButton icon="arrow-left" variant="outline" :aria-label="t('Précédent', 'Previous')" @click="scrollStrip(-1)" />
+					<UiIconButton icon="arrow-right" variant="outline" :aria-label="t('Suivant', 'Next')" @click="scrollStrip(1)" />
 				</div>
 			</div>
 			<div ref="strip" :class="$style.strip">
@@ -149,7 +151,7 @@ const scrollStrip = (dir: 1 | -1) => strip.value?.scrollBy({ left: dir * 520, be
 			<h2>{{ portfolioSite.contactTitle }}</h2>
 			<div :class="$style.contactActions">
 				<UiButton variant="solid" size="large" :class="$style.light" :href="`mailto:${profile.email}`">
-					Écrire à Elise
+					{{ t('Écrire à Elise', 'Email Elise') }}
 				</UiButton>
 				<UiButton variant="ghost" size="large" :class="$style.ghostLight" :href="profile.linkedin" target="_blank">
 					LinkedIn
@@ -161,7 +163,7 @@ const scrollStrip = (dir: 1 | -1) => strip.value?.scrollBy({ left: dir * 520, be
 						variant="ghost"
 						size="small"
 						:class="$style.ghostLight"
-						aria-label="Copier l'email"
+						:aria-label="t('Copier l\'email', 'Copy email')"
 						data-test-id="portfolio-copy-email"
 						@click="copyEmail"
 					/>
@@ -548,5 +550,23 @@ const scrollStrip = (dir: 1 | -1) => strip.value?.scrollBy({ left: dir * 520, be
 :global(.xfade-enter-from),
 :global(.xfade-leave-to) {
 	opacity: 0;
+}
+
+// FR / EN switch beside the nav links.
+.langSwitch {
+	padding: 2px 10px;
+	border: 1px solid rgba(255, 255, 255, 0.35);
+	border-radius: 999px;
+	background: none;
+	color: inherit;
+	font: inherit;
+	font-size: var(--font-size--2xs);
+	font-weight: var(--font-weight--bold);
+	letter-spacing: 0.08em;
+	cursor: pointer;
+
+	&:hover {
+		background: rgba(255, 255, 255, 0.12);
+	}
 }
 </style>

@@ -73,21 +73,120 @@
   ],
   "deliverables": [
     {
-      "src": "/images/artemis-1.png"
+      "src": "/images/artemis-1.png",
+      "mockup": "print",
+      "title": "Cartographier chaque besoin",
+      "text": "Notes d'atelier et carte des fonctionnalités : chaque besoin de gestion des entités est classé existant, nouveau ou livré dans l'incrément 1."
     },
     {
-      "src": "/images/artemis-2.png"
+      "src": "/images/artemis-2.png",
+      "mockup": "print",
+      "title": "Prioriser avec les métiers",
+      "text": "Un atelier MoSCoW pour décider ensemble de ce qui est indispensable au lancement et de ce qui peut attendre."
     },
     {
       "src": "/images/artemis-3.png",
-      "caption": "Avant"
+      "caption": "Avant",
+      "mockup": "stage",
+      "title": "Le point de départ",
+      "text": "Visual Scope : des tableaux denses, des actions cachées derrière des icônes et une navigation héritée."
     },
     {
       "src": "/images/artemis-4.png",
-      "caption": "Après"
+      "caption": "Après",
+      "mockup": "stage",
+      "title": "Une gestion des entités repensée",
+      "text": "Rechercher, modifier et suivre ses entités dans une interface claire, sans détour."
     }
   ],
-  "testimonial": {
-    "heading": "-"
+  "en": {
+    "meta": [
+      {
+        "label": "SECTEUR",
+        "value": "BANKING"
+      },
+      {
+        "label": "OUTILS",
+        "value": "Figma, Figjam, Jira, Miro, Teams, Agile methodology"
+      },
+      {
+        "label": "EXPÉRIENCE",
+        "value": "UX/UI DESIGN"
+      },
+      {
+        "label": "ANNÉE",
+        "value": "2023"
+      },
+      {
+        "label": "CLIENT",
+        "value": "CRÉDIT AGRICOLE CIB"
+      }
+    ],
+    "context": [
+      "As part of modernising the information system that manages reference data, Artemis is a complete redesign of the former Orion tool, built on obsolete software with limited performance, dated ergonomics and many duplicate records. The project redesigned the securities and holdings reference tool, used by more than 500 employees, on the group's Design System to ensure a consistent visual identity and easier maintenance. The transformation also answers the European Central Bank's (ECB) new regulatory requirements, and aims to modernise the interface, streamline processes and guarantee data quality, traceability and governance."
+    ],
+    "keyPoints": [
+      {
+        "icon": "🔍",
+        "title": "Business problem",
+        "text": "An obsolete reference tool causing duplicates, operational inefficiency and regulatory compliance risk (ECB) for more than 500 employees."
+      },
+      {
+        "icon": "🛠️",
+        "title": "Actions taken",
+        "text": "Audit of the existing tool, MVP scoping with business and IT, co-creation workshops, user journeys, backlog structuring (MoSCoW), UX/UI design aligned with the CACIB Design System."
+      },
+      {
+        "icon": "📈",
+        "title": "Results",
+        "text": "A shared, validated MVP vision, redesigned navigation and modules (Entities, People, Mandates…), fewer duplicates, reliable and traceable data, time saved with CSV import and smart forms, and a solid base for a large-scale rollout."
+      }
+    ],
+    "scope": [
+      {
+        "text": "Tool audit & sitemap"
+      },
+      {
+        "text": "Functional scoping and steering: prioritisation workshops with business and IT stakeholders to define the MVP scope."
+      },
+      {
+        "text": "User journeys."
+      },
+      {
+        "text": "Functional backlog: needs prioritised with the MoSCoW method."
+      },
+      {
+        "text": "Co-creation workshops with business teams and users."
+      },
+      {
+        "text": "Screen design & interactive prototypes."
+      },
+      {
+        "text": "Design reviews with developers."
+      },
+      {
+        "text": "Improving how the project teams organise and deliver."
+      }
+    ],
+    "deliverables": [
+      {
+        "title": "Mapping every need",
+        "text": "Workshop notes and a feature map: each entity-management need is tagged existing, new or delivered in increment 1."
+      },
+      {
+        "title": "Prioritising with the business",
+        "text": "A MoSCoW workshop to decide together what is essential at launch and what can wait."
+      },
+      {
+        "caption": "Before",
+        "title": "The starting point",
+        "text": "Visual Scope: dense tables, actions hidden behind icons and legacy navigation."
+      },
+      {
+        "caption": "After",
+        "title": "Entity management, rethought",
+        "text": "Search, edit and track entities in a clear interface, with no detours."
+      }
+    ]
   }
 }

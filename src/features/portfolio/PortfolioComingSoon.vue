@@ -1,27 +1,29 @@
 <script setup lang="ts">
 import './theme.css';
 import { UiButton } from '@/ui';
+import { computed } from 'vue';
 import { portfolioProfile, portfolioSite } from './portfolio.data';
+import { t } from './portfolio.i18n';
 
 defineProps<{ dark?: boolean }>();
 
 // Immersive projects still in design: teaser only, case studies to come.
-const coming = portfolioSite.comingSoon;
-const upcoming = coming.items;
+const coming = computed(() => portfolioSite.comingSoon);
+const upcoming = computed(() => coming.value.items);
 </script>
 
 <template>
 	<section :class="[$style.box, dark && $style.dark]" data-test-id="portfolio-coming-soon">
 		<div :class="$style.text">
-			<p :class="$style.label"><span :class="$style.pulse" /> En cours de conception</p>
+			<p :class="$style.label"><span :class="$style.pulse" /> {{ t('En cours de conception', 'In design') }}</p>
 			<h2 :class="$style.title">{{ coming.title }}</h2>
 			<p :class="$style.desc">{{ coming.text }}</p>
 			<UiButton
 				variant="outline"
 				:class="dark && $style.light"
-				:href="`mailto:${portfolioProfile.email}?subject=Projets immersifs`"
+				:href="`mailto:${portfolioProfile.email}?subject=${t('Projets immersifs', 'Immersive projects')}`"
 			>
-				En savoir plus en avant-première
+				{{ t('En savoir plus en avant-première', 'Get an early preview') }}
 			</UiButton>
 		</div>
 		<ul :class="$style.cards">
@@ -30,7 +32,7 @@ const upcoming = coming.items;
 					<span :class="$style.orb" />
 					<span :class="$style.grid" />
 				</span>
-				<span :class="$style.badge">Bientôt</span>
+				<span :class="$style.badge">{{ t('Bientôt', 'Soon') }}</span>
 				<strong>{{ u.title }}</strong>
 				<span :class="$style.tags">
 					<span v-for="t in u.tags" :key="t">{{ t }}</span>

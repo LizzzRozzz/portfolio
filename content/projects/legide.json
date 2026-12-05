@@ -65,16 +65,28 @@
   "deliverables": [
     {
       "src": "/images/legide-1.png",
-      "caption": "Landing page"
+      "caption": "Landing page",
+      "mockup": "stage",
+      "title": "Protéger ses créations, simplement",
+      "text": "La landing page présente l'offre blockchain des Huissiers de Justice de Paris en quelques secondes."
     },
     {
-      "src": "/images/legide-2.png"
+      "src": "/images/legide-2.png",
+      "mockup": "browser",
+      "title": "Trois étapes pour protéger une œuvre",
+      "text": "Choisir son niveau de protection, déposer sa création, accéder à ses documents."
     },
     {
-      "src": "/images/legide-3.png"
+      "src": "/images/legide-3.png",
+      "mockup": "print",
+      "title": "Un site qui inspire confiance",
+      "text": "Qui sommes-nous, pourquoi protéger, cas d'usage : des pages illustrées qui expliquent sans jargon."
     },
     {
-      "src": "/images/legide-4.png"
+      "src": "/images/legide-4.png",
+      "mockup": "print",
+      "title": "Une offre lisible",
+      "text": "Tarifs et questions fréquentes : la différence entre les deux protections se comprend tout de suite."
     }
   ],
   "testimonial": {
@@ -84,5 +96,93 @@
     ],
     "author": "Vincent Fournier",
     "role": "Senior managing consultant - Blockchain & Innovation IBM France - Associate partner IBM Consulting"
+  },
+  "en": {
+    "meta": [
+      {
+        "label": "SECTEUR",
+        "value": "LEGAL"
+      },
+      {
+        "label": "OUTILS",
+        "value": "Sketch, Illustrator, Invision"
+      },
+      {
+        "label": "EXPÉRIENCE",
+        "value": "UI DESIGN"
+      },
+      {
+        "label": "ANNÉE",
+        "value": "2020"
+      },
+      {
+        "label": "CLIENT",
+        "value": "PARIS CHAMBER OF BAILIFFS"
+      }
+    ],
+    "context": [
+      "The Paris Chamber of Bailiffs (CHDJP), in partnership with IBM, created Legide, a blockchain-based platform for filing and certifying works.",
+      "It gives creators, artists, developers, architects and designers a secure, tamper-proof way to protect their work with a time-stamped record.",
+      "Legide connects the creative world with the legal one, making it simpler for creators and bailiffs to work together."
+    ],
+    "keyPoints": [
+      {
+        "icon": "🔍",
+        "title": "Business problem",
+        "text": "Launching a new blockchain service that needed a clear, credible presentation to win over creators and build trust from day one."
+      },
+      {
+        "icon": "🛠️",
+        "title": "Actions taken",
+        "text": "Took part in the final scoping workshops and designed the UX/UI of the public website, with prototypes to align stakeholders and secure the product message before launch."
+      },
+      {
+        "icon": "📈",
+        "title": "Results",
+        "text": "A platform launched that people understand and trust, clearer key messages, faster end-of-project decisions and very positive client feedback on the quality of the work and its decisive role at a critical milestone."
+      }
+    ],
+    "scopeIntro": "I designed the showcase website and led the interface review meetings with the client.",
+    "scope": [
+      {
+        "lead": "Business workshop",
+        "text": "co-construction with stakeholders (CHDJP, IBM, designers, bailiffs) to identify user needs and functional expectations."
+      },
+      {
+        "lead": "UX/UI design",
+        "text": "design of the mobile app and the website, with smooth, intuitive user journeys."
+      },
+      {
+        "lead": "Prototyping",
+        "text": "interactive mockups to test concepts quickly and iterate on feedback."
+      }
+    ],
+    "deliverables": [
+      {
+        "caption": "Landing page",
+        "title": "Protect your work, simply",
+        "text": "The landing page presents the Paris Bailiffs' blockchain offer in a few seconds."
+      },
+      {
+        "title": "Three steps to protect a work",
+        "text": "Choose a protection level, file your creation, access your documents."
+      },
+      {
+        "title": "A site that builds trust",
+        "text": "About us, why protect, use cases: illustrated pages that explain without jargon."
+      },
+      {
+        "title": "A clear offer",
+        "text": "Pricing and FAQ: the difference between the two protections is obvious at once."
+      }
+    ],
+    "testimonial": {
+      "heading": "thanks.",
+      "quotes": [
+        "Hello Elise, just a quick email to thank you warmly for your contribution to project H, which you now know inside out ;) Your skills, combined with your human and relational qualities - listening, rigour, creativity, open-mindedness, curiosity - helped us speed up and pass an important milestone in a delicate client context."
+      ],
+      "author": "Vincent Fournier",
+      "role": "Senior managing consultant - Blockchain & Innovation IBM France - Associate partner IBM Consulting"
+    }
   }
 }

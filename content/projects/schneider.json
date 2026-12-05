@@ -68,16 +68,111 @@
   ],
   "deliverables": [
     {
-      "src": "/images/schneider-1.png"
+      "src": "/images/schneider-1.png",
+      "mockup": "display",
+      "title": "Laurent reçoit une alerte",
+      "text": "Dans le bus, l'analyste aperçoit une notification de CDC Solution : le storyboard part du terrain."
     },
     {
-      "src": "/images/schneider-2.png"
+      "src": "/images/schneider-2.png",
+      "mockup": "display",
+      "title": "Le technicien prend le relais",
+      "text": "Sur mobile, l'intervention se prépare avec les bonnes informations au bon moment."
     },
     {
-      "src": "/images/schneider-3.png"
+      "src": "/images/schneider-3.png",
+      "mockup": "display",
+      "title": "La décision au bureau",
+      "text": "Le directeur technique reprend la demande sur son ordinateur et valide l'intervention."
     },
     {
-      "src": "/images/schneider-4.png"
+      "src": "/images/schneider-4.png",
+      "mockup": "display",
+      "title": "Un parcours de bout en bout",
+      "text": "Du téléphone à l'écran de bureau : un seul fil, plusieurs personnes, plusieurs écrans."
     }
-  ]
+  ],
+  "en": {
+    "meta": [
+      {
+        "label": "SECTEUR",
+        "value": "ENERGY"
+      },
+      {
+        "label": "OUTILS",
+        "value": "Sketch, Illustrator, Invision"
+      },
+      {
+        "label": "EXPÉRIENCE",
+        "value": "UX/UI DESIGN"
+      },
+      {
+        "label": "ANNÉE",
+        "value": "2017"
+      },
+      {
+        "label": "CLIENT",
+        "value": "SCHNEIDER ELECTRIC"
+      }
+    ],
+    "context": [
+      "With digital transformation and automation on the rise, IBM answered a Schneider Electric tender with a POC (Proof of Concept).",
+      "The goal: rethink the user experience of tomorrow's Cognitive Data Center through a smart, human-centred interface.",
+      "The solution lets technical teams supervise and manage the critical infrastructure of the Building Management System (BMS) efficiently.",
+      "It is designed for technicians, analysts and technical directors, to reduce human error and prevent downtime."
+    ],
+    "keyPoints": [
+      {
+        "icon": "🔍",
+        "title": "Business problem",
+        "text": "Data Center supervision was complex and risky: hard-to-read BMS data, a heavy cognitive load for teams and a higher risk of human error affecting business continuity."
+      },
+      {
+        "icon": "🛠️",
+        "title": "Actions taken",
+        "text": "Field observation in a Data Center, user interviews and an IBM Design Thinking workshop; mobile & web UX/UI design of a POC focused on prioritising alerts, readable key indicators and collaboration between technical profiles; interactive prototyping to validate usage quickly."
+      },
+      {
+        "icon": "📈",
+        "title": "Results / Impact",
+        "text": "A prototype validated by IBM and Schneider Electric, critical data easier to understand, faster decisions during incidents and strong user buy-in for a more human, operational way to run the BMS."
+      }
+    ],
+    "scope": [
+      {
+        "lead": "Field observation",
+        "text": "a Data Center visit and user interviews to understand real day-to-day practices, needs and constraints."
+      },
+      {
+        "lead": "IBM Design Thinking",
+        "text": "a co-construction workshop to define personas, user journeys and functional priorities."
+      },
+      {
+        "lead": "UX/UI design",
+        "text": "a mobile app and a web interface built on ergonomics, information hierarchy and visual consistency."
+      },
+      {
+        "lead": "Interactive prototyping",
+        "text": "testable mockups to validate key journeys and interactions quickly."
+      }
+    ],
+    "deliverables": [
+      {
+        "title": "Laurent gets an alert",
+        "text": "On the bus, the analyst sees a CDC Solution notification: the storyboard starts in the field."
+      },
+      {
+        "title": "The technician takes over",
+        "text": "On mobile, the intervention is prepared with the right information at the right time."
+      },
+      {
+        "title": "The decision at the office",
+        "text": "The technical director picks up the request on his computer and approves the intervention."
+      },
+      {
+        "title": "An end-to-end journey",
+        "text": "From phone to desktop: one thread, several people, several screens."
+      }
+    ]
+  }
 }

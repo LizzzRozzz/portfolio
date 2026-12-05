@@ -49,16 +49,92 @@
   "deliverables": [
     {
       "src": "/images/beyond-asset-1.png",
-      "caption": "Page de connexion"
+      "caption": "Page de connexion",
+      "mockup": "stage",
+      "title": "Entrer dans Beyond",
+      "text": "Une page de connexion sobre, qui pose l'univers de la plateforme."
     },
     {
-      "src": "/images/beyond-asset-2.png"
+      "src": "/images/beyond-asset-2.png",
+      "mockup": "laptop",
+      "title": "Une plateforme, quatre univers",
+      "text": "Reality, Digital Site, Asset et Monitoring : le cycle de vie des infrastructures en quatre portes d'entrée."
     },
     {
-      "src": "/images/beyond-asset-3.png"
+      "src": "/images/beyond-asset-3.png",
+      "mockup": "tablet",
+      "title": "Mesurer sur la carte",
+      "text": "Sur le tracé autoroutier, chaque distance se lit segment par segment, directement sur la carte."
     },
     {
-      "src": "/images/beyond-asset-4.png"
+      "src": "/images/beyond-asset-4.png",
+      "mockup": "tablet",
+      "title": "Agir sur le terrain",
+      "text": "Sur tablette, l'agent traite plusieurs équipements d'un coup, sans revenir au bureau."
     }
-  ]
+  ],
+  "en": {
+    "meta": [
+      {
+        "label": "SECTEUR",
+        "value": "MOTORWAYS"
+      },
+      {
+        "label": "OUTILS",
+        "value": "Sketch, Invision, Material Design, Jira, Teams"
+      },
+      {
+        "label": "EXPÉRIENCE",
+        "value": "UX/UI DESIGN"
+      },
+      {
+        "label": "ANNÉE",
+        "value": "2021"
+      },
+      {
+        "label": "CLIENT",
+        "value": "VINCI AUTOROUTES"
+      }
+    ],
+    "context": [
+      "As part of developing the Beyond Asset platform at Sixense, the goal was a robust, unified solution to centralise, secure and optimise the management of infrastructure assets and maintenance operations, while making the interfaces easier to use and more consistent, in line with the Beyond suite's standards."
+    ],
+    "keyPoints": [
+      {
+        "icon": "🔍",
+        "title": "Business problem",
+        "text": "Fragmented infrastructure management and an inconsistent UX held back adoption, client satisfaction and the scalability of the Beyond Asset platform."
+      },
+      {
+        "icon": "🛠️",
+        "title": "Actions taken",
+        "text": "Needs gathering and field observation with technicians, collaborative business/client workshops, feature prioritisation, UX/UI design aligned with BEYOND (Material Design), mockups and design refinement with the PO, close work with the dev teams, user testing and Agile delivery."
+      },
+      {
+        "icon": "📈",
+        "title": "Results / Impact",
+        "text": "A unified user experience consistent with the BEYOND suite, higher client satisfaction, a fast release and a product ready to be extended and sold to new clients."
+      }
+    ],
+    "scope": [],
+    "deliverables": [
+      {
+        "caption": "Login page",
+        "title": "Entering Beyond",
+        "text": "A clean login page that sets the platform's tone."
+      },
+      {
+        "title": "One platform, four worlds",
+        "text": "Reality, Digital Site, Asset and Monitoring: the infrastructure life cycle through four entry points."
+      },
+      {
+        "title": "Measuring on the map",
+        "text": "Along the motorway, each distance reads segment by segment, right on the map."
+      },
+      {
+        "title": "Acting in the field",
+        "text": "On a tablet, the agent updates several assets at once, without going back to the office."
+      }
+    ]
+  }
 }

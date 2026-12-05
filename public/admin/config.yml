@@ -59,6 +59,46 @@ collections:
                   - { label: Mots-clés, name: tags, widget: list }
                   - { label: "Teinte du visuel (0-360)", name: hue, widget: number, value_type: int }
           - { label: Phrase de contact, name: contactTitle, widget: string }
+          - label: "Version anglaise (English)"
+            name: en
+            widget: object
+            collapsed: true
+            required: false
+            fields:
+              - label: Profil
+                name: profile
+                widget: object
+                fields:
+                  - { label: Métier (cartes), name: discipline, widget: string, required: false }
+                  - { label: Accroche, name: headline, widget: text, required: false }
+                  - { label: Intro, name: intro, widget: text, required: false }
+              - label: Accroche
+                name: positioning
+                widget: object
+                fields:
+                  - { label: Petite ligne au-dessus du nom, name: kicker, widget: string }
+                  - { label: Accroche, name: headline, widget: text }
+                  - { label: Introduction, name: intro, widget: text }
+              - label: Ce que j'apporte à l'immersif
+                name: pillars
+                widget: list
+                fields:
+                  - { label: Titre, name: title, widget: string }
+                  - { label: Texte, name: text, widget: text }
+              - label: Projets en cours de conception
+                name: comingSoon
+                widget: object
+                fields:
+                  - { label: Titre, name: title, widget: string }
+                  - { label: Texte, name: text, widget: text }
+                  - label: Projets
+                    name: items
+                    widget: list
+                    fields:
+                      - { label: Titre, name: title, widget: string }
+                      - { label: Mots-clés, name: tags, widget: list }
+                      - { label: "Teinte du visuel (0-360)", name: hue, widget: number, value_type: int }
+              - { label: Phrase de contact, name: contactTitle, widget: string }
 
   - name: projects
     label: Études de cas
@@ -105,6 +145,20 @@ collections:
         fields:
           - { label: Image, name: src, widget: image }
           - { label: Légende, name: caption, widget: string, required: false }
+          - label: Présentation
+            name: mockup
+            widget: select
+            required: false
+            default: print
+            options:
+              - { label: "Feuille imprimée", value: print }
+              - { label: "Ordinateur portable", value: laptop }
+              - { label: "Navigateur", value: browser }
+              - { label: "Tablette", value: tablet }
+              - { label: "Écran de bureau", value: display }
+              - { label: "Image déjà en maquette", value: stage }
+          - { label: Titre de la diapositive, name: title, widget: string, required: false }
+          - { label: Texte de la diapositive, name: text, widget: text, required: false }
       - label: Témoignage
         name: testimonial
         widget: object
@@ -114,3 +168,51 @@ collections:
           - { label: Citations, name: quotes, widget: list, field: { label: Citation, name: text, widget: text } }
           - { label: Auteur, name: author, widget: string, required: false }
           - { label: Fonction, name: role, widget: string, required: false }
+      - label: "Version anglaise (English)"
+        name: en
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+          - label: Informations
+            name: meta
+            widget: list
+            required: false
+            summary: "{{label}} : {{value}}"
+            fields:
+              - { label: "Libellé (garder SECTEUR, OUTILS…)", name: label, widget: string }
+              - { label: Valeur, name: value, widget: string }
+          - { label: Contexte, name: context, widget: list, required: false, field: { label: Paragraphe, name: text, widget: text } }
+          - label: Ce qu'il faut retenir
+            name: keyPoints
+            widget: list
+            required: false
+            fields:
+              - { label: Emoji, name: icon, widget: string }
+              - { label: Titre, name: title, widget: string }
+              - { label: Texte, name: text, widget: text }
+          - { label: "Intro du domaine d'intervention", name: scopeIntro, widget: text, required: false }
+          - label: Domaine d'intervention
+            name: scope
+            widget: list
+            required: false
+            fields:
+              - { label: Début en gras, name: lead, widget: string, required: false }
+              - { label: Texte, name: text, widget: text }
+          - label: "Livrables (même ordre que les images)"
+            name: deliverables
+            widget: list
+            required: false
+            fields:
+              - { label: Légende, name: caption, widget: string, required: false }
+              - { label: Titre de la diapositive, name: title, widget: string, required: false }
+              - { label: Texte de la diapositive, name: text, widget: text, required: false }
+          - label: Témoignage
+            name: testimonial
+            widget: object
+            required: false
+            fields:
+              - { label: Titre, name: heading, widget: string }
+              - { label: Citations, name: quotes, widget: list, field: { label: Citation, name: text, widget: text } }
+              - { label: Auteur, name: author, widget: string, required: false }
+              - { label: Fonction, name: role, widget: string, required: false }

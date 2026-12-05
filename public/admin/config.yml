@@ -138,7 +138,7 @@ collections:
                     name: captions
                     widget: list
                     required: false
-                    field: { label: Légende, name: text, widget: string }
+                    fields: [{ label: Légende, name: text, widget: string }]
 
   - name: projects
     label: Études de cas

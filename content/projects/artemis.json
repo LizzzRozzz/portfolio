@@ -22,7 +22,7 @@
     },
     {
       "label": "CLIENT",
-      "value": "CRÉDIT AGRICOLE CIB"
+      "value": "BANQUE D'INVESTISSEMENT"
     }
   ],
   "context": [
@@ -99,6 +99,9 @@
       "text": "Rechercher, modifier et suivre ses entités dans une interface claire, sans détour."
     }
   ],
+  "testimonial": {
+    "heading": "-"
+  },
   "en": {
     "meta": [
       {
@@ -119,7 +122,7 @@
       },
       {
         "label": "CLIENT",
-        "value": "CRÉDIT AGRICOLE CIB"
+        "value": "INVESTMENT BANK"
       }
     ],
     "context": [
@@ -187,6 +190,9 @@
         "title": "Entity management, rethought",
         "text": "Search, edit and track entities in a clear interface, with no detours."
       }
-    ]
+    ],
+    "testimonial": {
+      "heading": "-"
+    }
   }
 }

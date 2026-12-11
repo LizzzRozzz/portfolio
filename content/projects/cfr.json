@@ -22,7 +22,7 @@
     },
     {
       "label": "CLIENT",
-      "value": "CRÉDIT AGRICOLE CIB"
+      "value": "BANQUE D'INVESTISSEMENT"
     }
   ],
   "context": [
@@ -126,7 +126,7 @@
       },
       {
         "label": "CLIENT",
-        "value": "CRÉDIT AGRICOLE CIB"
+        "value": "INVESTMENT BANK"
       }
     ],
     "context": [

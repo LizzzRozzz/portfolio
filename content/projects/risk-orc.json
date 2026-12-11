@@ -22,7 +22,7 @@
     },
     {
       "label": "CLIENT",
-      "value": "BNP PARIBAS"
+      "value": "GRANDE BANQUE EUROPÉENNE"
     }
   ],
   "context": [
@@ -129,7 +129,7 @@
       },
       {
         "label": "CLIENT",
-        "value": "BNP PARIBAS"
+        "value": "MAJOR EUROPEAN BANK"
       }
     ],
     "context": [

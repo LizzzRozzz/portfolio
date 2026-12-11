@@ -26,14 +26,14 @@
     }
   ],
   "context": [
-    "Dans le cadre de sa stratégie d’innovation, Crédit Agricole CIB souhaitait concevoir une véritable plateforme digitale dédiée à l’innovation, afin de centraliser, valoriser et piloter l’ensemble de ses initiatives internes. Jusqu’alors, les projets et idées étaient suivis via des fichiers Excel, des présentations PowerPoint ou des échanges par e-mail, rendant la gestion du pipeline d’innovation lourde et peu lisible. Le projet Inside Inno avait pour ambition de créer un outil collaboratif unique, accessible à tous les collaborateurs, leur permettant de soumettre, suivre et valoriser leurs idées, tout en offrant aux équipes Innovation une vision consolidée du funnel d’innovation.",
-    "La page d’accueil devait également incarner une vitrine de l’innovation chez CACIB, présentant les projets phares, les partenariats FinTech et les retours d’expérience des collaborateurs."
+    "Dans le cadre de sa stratégie d’innovation, une grande banque d’investissement souhaitait concevoir une véritable plateforme digitale dédiée à l’innovation, afin de centraliser, valoriser et piloter l’ensemble de ses initiatives internes. Jusqu’alors, les projets et idées étaient suivis via des fichiers Excel, des présentations PowerPoint ou des échanges par e-mail, rendant la gestion du pipeline d’innovation lourde et peu lisible. Le projet Inside Inno avait pour ambition de créer un outil collaboratif unique, accessible à tous les collaborateurs, leur permettant de soumettre, suivre et valoriser leurs idées, tout en offrant aux équipes Innovation une vision consolidée du funnel d’innovation.",
+    "La page d’accueil devait également incarner une vitrine de l’innovation au sein de la banque, présentant les projets phares, les partenariats FinTech et les retours d’expérience des collaborateurs."
   ],
   "keyPoints": [
     {
       "icon": "🔍",
       "title": "Problème business",
-      "text": "Gestion de l’innovation fragmentée (Excel, PPT, emails) entraînant un manque de lisibilité, de traçabilité et de pilotage du pipeline d’innovation chez CACIB."
+      "text": "Gestion de l’innovation fragmentée (Excel, PPT, emails) entraînant un manque de lisibilité, de traçabilité et de pilotage du pipeline d’innovation au sein de la banque."
     },
     {
       "icon": "🛠️",
@@ -43,7 +43,7 @@
     {
       "icon": "📈",
       "title": "Résultats",
-      "text": "Plateforme collaborative centralisant le cycle de vie des idées, vision consolidée du funnel d’innovation pour le comité, amélioration de la prise de décision et de l’engagement des collaborateurs, et création d’une vitrine institutionnelle alignée avec le Design System CACIB."
+      "text": "Plateforme collaborative centralisant le cycle de vie des idées, vision consolidée du funnel d’innovation pour le comité, amélioration de la prise de décision et de l’engagement des collaborateurs, et création d’une vitrine institutionnelle alignée avec le Design System de la banque."
     }
   ],
   "scope": [
@@ -60,7 +60,7 @@
       "text": "Structuration du contenu et de la navigation : conception d’une page d’accueil valorisant l’innovation (actualités, projets, événements, partenariats)."
     },
     {
-      "text": "Conception UX/UI du portail en cohérence avec le Design System CACIB."
+      "text": "Conception UX/UI du portail en cohérence avec le Design System de la banque."
     },
     {
       "text": "Création du prototype interactif et tests utilisateurs auprès des parties prenantes."
@@ -78,7 +78,7 @@
       "caption": "Landing page",
       "mockup": "stage",
       "title": "Donner envie d'innover",
-      "text": "La landing page met en avant les projets, les actualités et l'appel à idées du CACIB."
+      "text": "La landing page met en avant les projets, les actualités et l'appel à idées de la banque."
     },
     {
       "src": "/images/inside-innovation-3.png",
@@ -96,10 +96,10 @@
   "testimonial": {
     "heading": "témoignage.",
     "quotes": [
-      "Elise a travaillé quelques années pour le studio Design Pure Pixel que j'ai créé au sein de la banque d'investissement du Crédit Agricole, CACIB. Notre collaboration s'est très bien passée et je ne peux que recommander Elise pour son professionnalisme, son exigence en terme d'UX/UI, et sa bonne humeur."
+      "Elise a travaillé quelques années pour le studio de design que j'ai créé au sein d'une grande banque d'investissement. Notre collaboration s'est très bien passée et je ne peux que recommander Elise pour son professionnalisme, son exigence en terme d'UX/UI, et sa bonne humeur."
     ],
     "author": "Eric Bezançon",
-    "role": "Responsable du Studio Pure Pixel CACIB"
+    "role": "Responsable d'un studio de design interne, banque d'investissement"
   },
   "en": {
     "meta": [
@@ -125,14 +125,14 @@
       }
     ],
     "context": [
-      "As part of its innovation strategy, Crédit Agricole CIB wanted a true digital platform dedicated to innovation, to centralise, showcase and steer all its internal initiatives. Until then, projects and ideas were tracked in Excel files, PowerPoint decks or email threads, making the innovation pipeline heavy to manage and hard to read. Inside Inno set out to create a single collaborative tool, open to every employee, to submit, follow and promote their ideas, while giving the Innovation teams a consolidated view of the innovation funnel.",
-      "The home page also had to be a showcase of innovation at CACIB, presenting flagship projects, FinTech partnerships and employees' stories."
+      "As part of its innovation strategy, a major investment bank wanted a true digital platform dedicated to innovation, to centralise, showcase and steer all its internal initiatives. Until then, projects and ideas were tracked in Excel files, PowerPoint decks or email threads, making the innovation pipeline heavy to manage and hard to read. Inside Inno set out to create a single collaborative tool, open to every employee, to submit, follow and promote their ideas, while giving the Innovation teams a consolidated view of the innovation funnel.",
+      "The home page also had to be a showcase of innovation within the bank, presenting flagship projects, FinTech partnerships and employees' stories."
     ],
     "keyPoints": [
       {
         "icon": "🔍",
         "title": "Business problem",
-        "text": "Innovation managed in fragments (Excel, PPT, emails), leaving CACIB with little visibility, traceability or control over its innovation pipeline."
+        "text": "Innovation managed in fragments (Excel, PPT, emails), leaving the bank with little visibility, traceability or control over its innovation pipeline."
       },
       {
         "icon": "🛠️",
@@ -142,7 +142,7 @@
       {
         "icon": "📈",
         "title": "Results",
-        "text": "A collaborative platform covering the whole life of an idea, a consolidated view of the funnel for the committee, better decisions and employee engagement, and an institutional showcase aligned with the CACIB Design System."
+        "text": "A collaborative platform covering the whole life of an idea, a consolidated view of the funnel for the committee, better decisions and employee engagement, and an institutional showcase aligned with the bank's Design System."
       }
     ],
     "scope": [
@@ -159,7 +159,7 @@
         "text": "Content and navigation structure: a home page that showcases innovation (news, projects, events, partnerships)."
       },
       {
-        "text": "UX/UI design of the portal, consistent with the CACIB Design System."
+        "text": "UX/UI design of the portal, consistent with the bank's Design System."
       },
       {
         "text": "Interactive prototype and user testing with stakeholders."
@@ -173,7 +173,7 @@
       {
         "caption": "Landing page",
         "title": "Making people want to innovate",
-        "text": "The landing page showcases CACIB's projects, news and call for ideas."
+        "text": "The landing page showcases the bank's projects, news and call for ideas."
       },
       {
         "title": "Following an idea campaign",
@@ -187,10 +187,10 @@
     "testimonial": {
       "heading": "testimonial.",
       "quotes": [
-        "Elise worked for several years at Pure Pixel, the design studio I created within Crédit Agricole's investment bank, CACIB. Our collaboration went very well and I can only recommend Elise for her professionalism, her high UX/UI standards and her good humour."
+        "Elise worked for several years at the design studio I created within a major investment bank. Our collaboration went very well and I can only recommend Elise for her professionalism, her high UX/UI standards and her good humour."
       ],
       "author": "Eric Bezançon",
-      "role": "Head of Studio Pure Pixel, CACIB"
+      "role": "Head of an in-house design studio, investment bank"
     }
   }
 }

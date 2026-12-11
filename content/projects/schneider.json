@@ -26,7 +26,7 @@
     }
   ],
   "context": [
-    "Dans un contexte de transformation numérique et d’automatisation croissante, IBM a répondu à un appel d’offres de Schneider Electric sous la forme d’un POC (Proof of Concept).",
+    "Dans un contexte de transformation numérique et d’automatisation croissante, notre équipe a répondu à un appel d’offres d’un grand groupe de l’énergie sous la forme d’un POC (Proof of Concept).",
     "L’objectif : repenser l’expérience utilisateur du Data Center Cognitif de demain à travers une interface intelligente et centrée sur l’humain.",
     "Cette solution permet aux équipes techniques de superviser et gérer efficacement les infrastructures critiques du Building Management System (BMS).",
     "Elle s’adresse aux techniciens, analystes et directeurs techniques, avec pour but de réduire les erreurs humaines et prévenir les interruptions d’activité."
@@ -40,12 +40,12 @@
     {
       "icon": "🛠️",
       "title": "Actions menées",
-      "text": "Observation terrain en Data Center, interviews utilisateurs et atelier IBM Design Thinking ; conception UX/UI mobile & web d’un POC centré sur la hiérarchisation des alertes, la lisibilité des indicateurs clés et la collaboration entre profils techniques ; prototypage interactif pour valider rapidement les usages."
+      "text": "Observation terrain en Data Center, interviews utilisateurs et atelier Design Thinking ; conception UX/UI mobile & web d’un POC centré sur la hiérarchisation des alertes, la lisibilité des indicateurs clés et la collaboration entre profils techniques ; prototypage interactif pour valider rapidement les usages."
     },
     {
       "icon": "📈",
       "title": "Résultats / Impact",
-      "text": "Prototype validé par IBM et Schneider Electric, amélioration de la compréhension des données critiques, prise de décision plus rapide en situation d’incident et forte adhésion des utilisateurs à une approche plus humaine et opérationnelle du pilotage BMS."
+      "text": "Prototype validé par le client, amélioration de la compréhension des données critiques, prise de décision plus rapide en situation d’incident et forte adhésion des utilisateurs à une approche plus humaine et opérationnelle du pilotage BMS."
     }
   ],
   "scope": [
@@ -54,7 +54,7 @@
       "text": "visite d’un Data Center et interviews utilisateurs pour comprendre les pratiques, besoins et contraintes réelles du quotidien."
     },
     {
-      "lead": "Méthodologie IBM Design Thinking",
+      "lead": "Méthodologie Design Thinking",
       "text": "animation d’un atelier de co-construction pour définir les personas, parcours utilisateurs et priorités fonctionnelles."
     },
     {
@@ -92,9 +92,6 @@
       "text": "Du téléphone à l'écran de bureau : un seul fil, plusieurs personnes, plusieurs écrans."
     }
   ],
-  "testimonial": {
-    "heading": "."
-  },
   "en": {
     "meta": [
       {
@@ -119,7 +116,7 @@
       }
     ],
     "context": [
-      "With digital transformation and automation on the rise, IBM answered a Schneider Electric tender with a POC (Proof of Concept).",
+      "With digital transformation and automation on the rise, our team answered a tender from a global energy group with a POC (Proof of Concept).",
       "The goal: rethink the user experience of tomorrow's Cognitive Data Center through a smart, human-centred interface.",
       "The solution lets technical teams supervise and manage the critical infrastructure of the Building Management System (BMS) efficiently.",
       "It is designed for technicians, analysts and technical directors, to reduce human error and prevent downtime."
@@ -133,12 +130,12 @@
       {
         "icon": "🛠️",
         "title": "Actions taken",
-        "text": "Field observation in a Data Center, user interviews and an IBM Design Thinking workshop; mobile & web UX/UI design of a POC focused on prioritising alerts, readable key indicators and collaboration between technical profiles; interactive prototyping to validate usage quickly."
+        "text": "Field observation in a Data Center, user interviews and a Design Thinking workshop; mobile & web UX/UI design of a POC focused on prioritising alerts, readable key indicators and collaboration between technical profiles; interactive prototyping to validate usage quickly."
       },
       {
         "icon": "📈",
         "title": "Results / Impact",
-        "text": "A prototype validated by IBM and Schneider Electric, critical data easier to understand, faster decisions during incidents and strong user buy-in for a more human, operational way to run the BMS."
+        "text": "A prototype validated by the client, critical data easier to understand, faster decisions during incidents and strong user buy-in for a more human, operational way to run the BMS."
       }
     ],
     "scope": [
@@ -147,7 +144,7 @@
         "text": "a Data Center visit and user interviews to understand real day-to-day practices, needs and constraints."
       },
       {
-        "lead": "IBM Design Thinking",
+        "lead": "Design Thinking",
         "text": "a co-construction workshop to define personas, user journeys and functional priorities."
       },
       {
@@ -176,9 +173,6 @@
         "title": "An end-to-end journey",
         "text": "From phone to desktop: one thread, several people, several screens."
       }
-    ],
-    "testimonial": {
-      "heading": "."
-    }
+    ]
   }
 }

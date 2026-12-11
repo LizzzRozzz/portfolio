@@ -204,8 +204,8 @@ collections:
         widget: object
         required: false
         fields:
-          - { label: "Titre (ex. témoignage.)", name: heading, widget: string }
-          - { label: Citations, name: quotes, widget: list, field: { label: Citation, name: text, widget: text } }
+          - { label: "Titre (ex. témoignage.)", name: heading, widget: string, required: false }
+          - { label: Citations, name: quotes, widget: list, required: false, field: { label: Citation, name: text, widget: text } }
           - { label: Auteur, name: author, widget: string, required: false }
           - { label: Fonction, name: role, widget: string, required: false }
       - label: "Version anglaise (English)"
@@ -252,7 +252,7 @@ collections:
             widget: object
             required: false
             fields:
-              - { label: Titre, name: heading, widget: string }
-              - { label: Citations, name: quotes, widget: list, field: { label: Citation, name: text, widget: text } }
+              - { label: Titre, name: heading, widget: string, required: false }
+              - { label: Citations, name: quotes, widget: list, required: false, field: { label: Citation, name: text, widget: text } }
               - { label: Auteur, name: author, widget: string, required: false }
               - { label: Fonction, name: role, widget: string, required: false }

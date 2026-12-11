@@ -37,7 +37,7 @@
     {
       "icon": "🛠️",
       "title": "Actions menées",
-      "text": "Audit de l’existant, cadrage du périmètre MVP avec les métiers et l’IT, animation d’ateliers de co-création, définition des parcours utilisateurs, structuration du backlog (MoSCoW), conception UX/UI et alignement avec le Design System CACIB."
+      "text": "Audit de l’existant, cadrage du périmètre MVP avec les métiers et l’IT, animation d’ateliers de co-création, définition des parcours utilisateurs, structuration du backlog (MoSCoW), conception UX/UI et alignement avec le Design System de la banque."
     },
     {
       "icon": "📈",
@@ -99,9 +99,6 @@
       "text": "Rechercher, modifier et suivre ses entités dans une interface claire, sans détour."
     }
   ],
-  "testimonial": {
-    "heading": "-"
-  },
   "en": {
     "meta": [
       {
@@ -137,7 +134,7 @@
       {
         "icon": "🛠️",
         "title": "Actions taken",
-        "text": "Audit of the existing tool, MVP scoping with business and IT, co-creation workshops, user journeys, backlog structuring (MoSCoW), UX/UI design aligned with the CACIB Design System."
+        "text": "Audit of the existing tool, MVP scoping with business and IT, co-creation workshops, user journeys, backlog structuring (MoSCoW), UX/UI design aligned with the bank's Design System."
       },
       {
         "icon": "📈",
@@ -190,9 +187,6 @@
         "title": "Entity management, rethought",
         "text": "Search, edit and track entities in a clear interface, with no detours."
       }
-    ],
-    "testimonial": {
-      "heading": "."
-    }
+    ]
   }
 }

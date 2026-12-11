@@ -36,7 +36,15 @@ const raw: ProjectFile[] = Object.values(files)
 	.map((p) => ({ ...p, scope: p.scope ?? [], deliverables: p.deliverables ?? [], keyPoints: p.keyPoints ?? [], context: p.context ?? [] }))
 	.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 
-const french = ({ en: _en, ...p }: ProjectFile): PortfolioProject => p;
+// A testimonial shows only when it has at least one real quote ("-" or "." alone do not count).
+const realText = (q: unknown) => typeof q === 'string' && q.trim().replace(/^[-.\s]+$/, '') !== '';
+const testimonialOf = (t: Partial<PortfolioTestimonial> | undefined, fallback: string): PortfolioTestimonial | undefined => {
+	const quotes = (t?.quotes ?? []).filter(realText);
+	if (!quotes.length) return undefined;
+	const heading = realText(t?.heading) ? (t!.heading as string) : fallback;
+	return { ...t, heading, quotes };
+};
+const french = ({ en: _en, ...p }: ProjectFile): PortfolioProject => ({ ...p, testimonial: testimonialOf(p.testimonial, 'témoignage.') });
 // English: each field the "en" block fills replaces the French one; an empty one keeps the French.
 const english = (p: ProjectFile): PortfolioProject => {
 	const e = p.en ?? {};
@@ -48,7 +56,7 @@ const english = (p: ProjectFile): PortfolioProject => {
 		scopeIntro: e.scopeIntro || p.scopeIntro,
 		scope: filled(e.scope) ? e.scope : p.scope,
 		deliverables: p.deliverables.map((d, i) => ({ ...d, ...defined(e.deliverables?.[i]) })),
-		testimonial: e.testimonial?.quotes?.length ? e.testimonial : p.testimonial,
+		testimonial: testimonialOf(e.testimonial, 'testimonial.') ?? testimonialOf(p.testimonial, 'testimonial.'),
 	};
 };
 

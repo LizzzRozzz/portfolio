@@ -26,7 +26,7 @@
     }
   ],
   "context": [
-    "Dans le cadre du développement de la plateforme Beyond Asset chez Sixense, l’objectif du projet était de concevoir une solution robuste et unifiée permettant de centraliser, sécuriser et optimiser la gestion du patrimoine et des opérations de maintenance des infrastructures, tout en améliorant l’ergonomie et la cohérence des interfaces afin d’aligner l’expérience utilisateur sur les standards de la suite Beyond."
+    "Dans le cadre du développement de la plateforme Beyond Asset chez un acteur de l’ingénierie des infrastructures, l’objectif du projet était de concevoir une solution robuste et unifiée permettant de centraliser, sécuriser et optimiser la gestion du patrimoine et des opérations de maintenance des infrastructures, tout en améliorant l’ergonomie et la cohérence des interfaces afin d’aligner l’expérience utilisateur sur les standards de la suite Beyond."
   ],
   "keyPoints": [
     {
@@ -73,9 +73,6 @@
       "text": "Sur tablette, l'agent traite plusieurs équipements d'un coup, sans revenir au bureau."
     }
   ],
-  "testimonial": {
-    "heading": "."
-  },
   "en": {
     "meta": [
       {
@@ -100,7 +97,7 @@
       }
     ],
     "context": [
-      "As part of developing the Beyond Asset platform at Sixense, the goal was a robust, unified solution to centralise, secure and optimise the management of infrastructure assets and maintenance operations, while making the interfaces easier to use and more consistent, in line with the Beyond suite's standards."
+      "As part of developing the Beyond Asset platform at an infrastructure engineering company, the goal was a robust, unified solution to centralise, secure and optimise the management of infrastructure assets and maintenance operations, while making the interfaces easier to use and more consistent, in line with the Beyond suite's standards."
     ],
     "keyPoints": [
       {
@@ -138,9 +135,6 @@
         "title": "Acting in the field",
         "text": "On a tablet, the agent updates several assets at once, without going back to the office."
       }
-    ],
-    "testimonial": {
-      "heading": "."
-    }
+    ]
   }
 }

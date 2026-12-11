@@ -26,7 +26,7 @@
     }
   ],
   "context": [
-    "La Chambre des Huissiers de Justice de Paris (CHDJP), en partenariat avec IBM, a créé Legide, une plateforme de dépôt et de constat basée sur la Blockchain.",
+    "Une institution de la profession juridique à Paris a créé, avec un partenaire technologique, Legide, une plateforme de dépôt et de constat basée sur la Blockchain.",
     "Elle offre aux créateurs, artistes, développeurs, architectes et designers un moyen sécurisé et infalsifiable de protéger leurs œuvres grâce à un enregistrement horodaté.",
     "Legide relie le monde créatif au domaine juridique, en simplifiant la collaboration entre créateurs et huissiers de justice."
   ],
@@ -51,7 +51,7 @@
   "scope": [
     {
       "lead": "Atelier métier",
-      "text": "co-construction avec les parties prenantes (CHDJP, IBM, designers, huissiers) afin d’identifier les besoins utilisateurs et les attentes fonctionnelles."
+      "text": "co-construction avec les parties prenantes (client, équipe technique, designers, huissiers) afin d’identifier les besoins utilisateurs et les attentes fonctionnelles."
     },
     {
       "lead": "Conception UX/UI",
@@ -68,7 +68,7 @@
       "caption": "Landing page",
       "mockup": "stage",
       "title": "Protéger ses créations, simplement",
-      "text": "La landing page présente l'offre blockchain des Huissiers de Justice de Paris en quelques secondes."
+      "text": "La landing page présente l'offre blockchain de la plateforme en quelques secondes."
     },
     {
       "src": "/images/legide-2.png",
@@ -95,7 +95,7 @@
       "Bonjour Elise, ce simple mail pour te remercier vivement de ta contribution sur le projet H dont tu sais tout désormais ;) Tes compétences combinées avec tes qualités humaines et relationnelles - Écoute, rigueur, créativité, ouverture d’esprit, curiosité - ont permis d’accélérer pour passer un jalon important, dans un contexte client délicat."
     ],
     "author": "Vincent Fournier",
-    "role": "Senior managing consultant - Blockchain & Innovation IBM France - Associate partner IBM Consulting"
+    "role": "Senior Managing Consultant - Blockchain & Innovation, cabinet de conseil"
   },
   "en": {
     "meta": [
@@ -121,7 +121,7 @@
       }
     ],
     "context": [
-      "The Paris Chamber of Bailiffs (CHDJP), in partnership with IBM, created Legide, a blockchain-based platform for filing and certifying works.",
+      "A Paris legal professional body, with a technology partner, created Legide, a blockchain-based platform for filing and certifying works.",
       "It gives creators, artists, developers, architects and designers a secure, tamper-proof way to protect their work with a time-stamped record.",
       "Legide connects the creative world with the legal one, making it simpler for creators and bailiffs to work together."
     ],
@@ -146,7 +146,7 @@
     "scope": [
       {
         "lead": "Business workshop",
-        "text": "co-construction with stakeholders (CHDJP, IBM, designers, bailiffs) to identify user needs and functional expectations."
+        "text": "co-construction with stakeholders (client, tech team, designers, bailiffs) to identify user needs and functional expectations."
       },
       {
         "lead": "UX/UI design",
@@ -161,7 +161,7 @@
       {
         "caption": "Landing page",
         "title": "Protect your work, simply",
-        "text": "The landing page presents the Paris Bailiffs' blockchain offer in a few seconds."
+        "text": "The landing page presents the platform's blockchain offer in a few seconds."
       },
       {
         "title": "Three steps to protect a work",
@@ -182,7 +182,7 @@
         "Hello Elise, just a quick email to thank you warmly for your contribution to project H, which you now know inside out ;) Your skills, combined with your human and relational qualities - listening, rigour, creativity, open-mindedness, curiosity - helped us speed up and pass an important milestone in a delicate client context."
       ],
       "author": "Vincent Fournier",
-      "role": "Senior managing consultant - Blockchain & Innovation IBM France - Associate partner IBM Consulting"
+      "role": "Senior Managing Consultant - Blockchain & Innovation, consulting firm"
     }
   }
 }

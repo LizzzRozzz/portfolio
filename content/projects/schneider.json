@@ -22,7 +22,7 @@
     },
     {
       "label": "CLIENT",
-      "value": "SCHNEIDER ELECTRIC"
+      "value": "GROUPE INTERNATIONAL DE L'ÉNERGIE"
     }
   ],
   "context": [
@@ -92,6 +92,9 @@
       "text": "Du téléphone à l'écran de bureau : un seul fil, plusieurs personnes, plusieurs écrans."
     }
   ],
+  "testimonial": {
+    "heading": "."
+  },
   "en": {
     "meta": [
       {
@@ -112,7 +115,7 @@
       },
       {
         "label": "CLIENT",
-        "value": "SCHNEIDER ELECTRIC"
+        "value": "GLOBAL ENERGY GROUP"
       }
     ],
     "context": [
@@ -173,6 +176,9 @@
         "title": "An end-to-end journey",
         "text": "From phone to desktop: one thread, several people, several screens."
       }
-    ]
+    ],
+    "testimonial": {
+      "heading": "."
+    }
   }
 }

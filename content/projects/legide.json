@@ -22,7 +22,7 @@
     },
     {
       "label": "CLIENT",
-      "value": "CHAMBRE DES HUISSIERS DE JUSTICES"
+      "value": "INSTITUTION JURIDIQUE"
     }
   ],
   "context": [
@@ -117,7 +117,7 @@
       },
       {
         "label": "CLIENT",
-        "value": "PARIS CHAMBER OF BAILIFFS"
+        "value": "LEGAL INSTITUTION"
       }
     ],
     "context": [

@@ -26,7 +26,7 @@
     }
   ],
   "context": [
-    "Dans le cadre de la modernisation du système d’information dédié à la gestion des données de référence, Artemis est une refonte complète de l’ancien outil Orion, développé sur un progiciel obsolète, aux performances limitées, à l’ergonomie dépassée et générant de nombreux doublons d’informations. Le projet, sur la refonte de l’outil référentiel de titres et de participations, utilisé par plus de 500 collaborateurs, en intégrant le Design System du groupe afin d’assurer une identité visuelle cohérente et une meilleure maintenabilité. Cette transformation répond également aux nouvelles exigences réglementaires de la Banque Centrale Européenne (BCE) et vise à moderniser l’interface, rationaliser les processus et garantir la qualité, la traçabilité et la gouvernance des données."
+    "Dans le cadre de la modernisation du système d’information dédié à la gestion des données de référence, Artemis est une refonte complète de l’ancien outil, développé sur un progiciel obsolète, aux performances limitées, à l’ergonomie dépassée et générant de nombreux doublons d’informations. Le projet, sur la refonte de l’outil référentiel de titres et de participations, utilisé par plus de 500 collaborateurs, en intégrant le Design System du groupe afin d’assurer une identité visuelle cohérente et une meilleure maintenabilité. Cette transformation répond également aux nouvelles exigences réglementaires de la Banque Centrale Européenne (BCE) et vise à moderniser l’interface, rationaliser les processus et garantir la qualité, la traçabilité et la gouvernance des données."
   ],
   "keyPoints": [
     {
@@ -123,7 +123,7 @@
       }
     ],
     "context": [
-      "As part of modernising the information system that manages reference data, Artemis is a complete redesign of the former Orion tool, built on obsolete software with limited performance, dated ergonomics and many duplicate records. The project redesigned the securities and holdings reference tool, used by more than 500 employees, on the group's Design System to ensure a consistent visual identity and easier maintenance. The transformation also answers the European Central Bank's (ECB) new regulatory requirements, and aims to modernise the interface, streamline processes and guarantee data quality, traceability and governance."
+      "As part of modernising the information system that manages reference data, Artemis is a complete redesign of the former tool, built on obsolete software with limited performance, dated ergonomics and many duplicate records. The project redesigned the securities and holdings reference tool, used by more than 500 employees, on the group's Design System to ensure a consistent visual identity and easier maintenance. The transformation also answers the European Central Bank's (ECB) new regulatory requirements, and aims to modernise the interface, streamline processes and guarantee data quality, traceability and governance."
     ],
     "keyPoints": [
       {

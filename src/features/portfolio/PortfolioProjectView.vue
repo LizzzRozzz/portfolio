@@ -271,7 +271,7 @@ watch(
 					<PortfolioProjectCard v-for="other in others" :key="other.slug" :project="other" compact />
 				</div>
 				<div :class="$style.cta">
-					<p>{{ t('Un projet immersif ou une application métier à concevoir ?', 'An immersive project or a business app to design?') }}</p>
+					<p>{{ t('Un projet immersif à faire exister, des équipes à faire avancer ensemble ?', 'An immersive project to bring to life, teams to move forward together?') }}</p>
 					<UiButton variant="solid" size="large" :class="$style.light" :href="`mailto:${portfolioProfile.email}`">
 						{{ t('Écrire à Elise', 'Email Elise') }}
 					</UiButton>

@@ -22,7 +22,7 @@
     },
     {
       "label": "CLIENT",
-      "value": "VINCI AUTOROUTES"
+      "value": "GROUPE AUTOROUTIER"
     }
   ],
   "context": [
@@ -73,6 +73,9 @@
       "text": "Sur tablette, l'agent traite plusieurs équipements d'un coup, sans revenir au bureau."
     }
   ],
+  "testimonial": {
+    "heading": "."
+  },
   "en": {
     "meta": [
       {
@@ -93,7 +96,7 @@
       },
       {
         "label": "CLIENT",
-        "value": "VINCI AUTOROUTES"
+        "value": "MOTORWAY OPERATOR"
       }
     ],
     "context": [
@@ -135,6 +138,9 @@
         "title": "Acting in the field",
         "text": "On a tablet, the agent updates several assets at once, without going back to the office."
       }
-    ]
+    ],
+    "testimonial": {
+      "heading": "."
+    }
   }
 }
